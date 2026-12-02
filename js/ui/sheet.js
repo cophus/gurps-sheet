@@ -442,10 +442,31 @@ function TechniqueBase({ s, skills, update }) {
     </select>)</span>`;
 }
 
-function CoversEditor({ s, update }) {
+function CoversEditor({ s, update, onDone }) {
   return html`<label class="covers-edit small muted">Covers
-    <input class="plain" placeholder="Skills this wildcard replaces, separated by commas" value=${(s.wildcard_covers || []).join(', ')}
-      onInput=${(e) => update(() => { s.wildcard_covers = e.target.value.split(',').map((x) => x.trim()).filter(Boolean); })} /></label>`;
+    <input class="plain" placeholder="Skills this wildcard always replaces, separated by commas; add (Specialty) to limit one" value=${(s.wildcard_covers || []).join(', ')}
+      onInput=${(e) => update(() => { s.wildcard_covers = e.target.value.split(',').map((x) => x.trim()).filter(Boolean); })} />
+    ${onDone && html`<button class="link" onClick=${onDone}>done</button>`}</label>`;
+}
+
+// Under a wildcard skill: what it always covers (editable, for GM rulings),
+// and a collapsed list of what it covers only in some situations.
+function WildcardInfo({ s, update, custom }) {
+  const [editing, setEditing] = useState(false);
+  const groups = s.wildcard_situational || [];
+  const extra = groups.reduce((n, g) => n + g.skills.length, 0);
+  const list = (s.wildcard_covers || []).join(', ');
+  return html`<div class="wild-info small muted">
+    ${s.wildcard_spells ? html`<div class="covers">Covers every spell, at minus its prerequisite count</div>`
+      : custom || editing ? html`<${CoversEditor} s=${s} update=${update} onDone=${editing ? () => setEditing(false) : null} />`
+      : html`<div class="covers-line"><span class="covers" title=${list}>Covers ${list || 'nothing yet'}</span>
+          <button class="link" title="Change what this wildcard always covers, for your GM's rulings" onClick=${() => setEditing(true)}>edit</button></div>`}
+    ${(extra > 0 || s.wildcard_note) && html`<details class="situational">
+      <summary>${extra ? `Sometimes covers ${extra} more` : 'Note'}</summary>
+      ${s.wildcard_note && html`<p>${s.wildcard_note}</p>`}
+      ${extra > 0 && html`<ul>${groups.map((g) => html`<li><strong>${g.when}:</strong> ${g.skills.join(', ')}</li>`)}</ul>`}
+    </details>`}
+  </div>`;
 }
 
 function Skills({ ch, calc, update }) {
@@ -472,9 +493,8 @@ function Skills({ ch, calc, update }) {
             ${s.tech_level != null && 'tech_level' in s ? html`<span class="tl">/TL<input class="slot tl-in" value=${s.tech_level} size="2" onInput=${(e) => update(() => { s.tech_level = e.target.value; })} /></span>` : ''}
             ${!attr ? html` <${TechniqueBase} s=${s} skills=${ch.skills} update=${update} />` : ''}
             ${c?.bonus ? html`<span class="bonus" title="Bonus from traits or equipment">${signed(c.bonus)}</span>` : ''}
-            ${diff === 'w' && (custom ? html`<${CoversEditor} s=${s} update=${update} />`
-              : s.wildcard_covers?.length ? html`<div class="covers muted small" title=${s.wildcard_covers.join(', ')}>Covers ${s.wildcard_covers.join(', ')}</div>`
-              : s.wildcard_spells ? html`<div class="covers muted small">Covers every spell, at minus its prerequisite count</div>` : '')}</td>
+            ${diff === 'w' && html`<${WildcardInfo} s=${s} update=${update} custom=${custom} />`}
+            ${c?.situational?.map((x) => html`<div class="sit-hint muted small" title="Situational wildcard coverage">${x.wildcard} ${x.level}: ${x.when}</div>`)}</td>
           <td>${custom ? html`<${DiffEditor} entry=${s} update=${update} />` : diffLabel(s.difficulty)}</td>
           <td><${Stepper} value=${s.points ?? 0} min=${0} width=${2}
             up=${attr ? scaled(upPts, k) : (p) => p + 1} down=${attr ? scaled(downPts, k) : (p) => Math.max(0, p - 1)}
@@ -492,7 +512,7 @@ function Skills({ ch, calc, update }) {
         if (name.endsWith('!')) Object.assign(e, { difficulty: 'dx/w', points: 3, wildcard_covers: [] });
         addFresh(ch.skills, e);
       })} />
-    <p class="small muted">The Power-Ups 7 wildcard skills are in the list. For your own (Sports!, Weapons!, and so on), add a custom skill whose name ends in “!” and list the skills it covers. Covered skills then use the wildcard's level.</p>
+    <p class="small muted">The Power-Ups 7 wildcard skills are in the list. For your own (Sports!, Weapons!, and so on), add a custom skill whose name ends in “!” and list the skills it covers. Covered skills then use the wildcard's level. Skills a wildcard covers only in some situations keep their own level and show the wildcard's level underneath.</p>
   </${Card}>`;
 }
 

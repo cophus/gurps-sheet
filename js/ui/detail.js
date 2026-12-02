@@ -69,6 +69,8 @@ export function EntrySummary({ kind, entry: e, descs, cost }) {
     facts.push(['Type', diffLabel(e.difficulty)]);
     if (e.wildcard_covers?.length) facts.push(['Covers', e.wildcard_covers.join(', ')]);
     if (e.wildcard_spells) facts.push(['Covers', 'every spell, at minus its prerequisite count']);
+    if (e.wildcard_situational?.length) facts.push(['Sometimes', e.wildcard_situational.map((g) => `${g.when}: ${g.skills.join(', ')}`).join('. ')]);
+    if (e.wildcard_note) facts.push(['Note', e.wildcard_note]);
     const d = defaultsLabel(e);
     if (d) facts.push([splitDifficulty(e.difficulty).attr ? 'Defaults' : 'Default', d]);
     if (e.limit != null && !splitDifficulty(e.difficulty).attr) facts.push(['Max', `default ${signed(Number(e.limit))}`]);

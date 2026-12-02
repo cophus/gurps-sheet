@@ -94,6 +94,7 @@ def flatten(rows, groups=()):
 # Extra search terms for entries the library names differently from the book.
 ALIASES = {
     "Airshipman": ["Crewman"], "Seamanship": ["Crewman"], "Spacer": ["Crewman"],
+    "Parry Missile-Weapons": ["Parry Missile Weapons"],
 }
 
 
@@ -115,8 +116,11 @@ def wildcard_rows(out_dir):
             "difficulty": f"{w['attr']}/w",
             "points": 3,
             "wildcard_covers": w["covers"],
+            "wildcard_situational": w.get("situational", []),
             "src": "PU7",
         }
+        if w.get("note"):
+            row["wildcard_note"] = w["note"]
         if w.get("spells"):
             row["wildcard_spells"] = True
         rows.append(row)

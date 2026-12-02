@@ -382,6 +382,15 @@ details.customize summary { cursor: pointer; font-size: 12px; color: var(--muted
 details.customize summary:hover { color: var(--accent); }
 input.name-in { font-weight: 500; min-width: 14ch; }
 .covers { margin-top: 1px; max-width: 60ch; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.covers-line { display: flex; align-items: baseline; gap: 6px; }
+.covers-line .covers { min-width: 0; }
+.covers-line button.link, .covers-edit button.link { font-size: 11px; flex: none; }
+details.situational { margin-top: 1px; max-width: 70ch; }
+details.situational summary { cursor: pointer; }
+details.situational summary:hover { color: var(--accent); }
+details.situational p, details.situational ul { margin: 2px 0 4px; padding-left: 16px; }
+details.situational li { margin: 1px 0; }
+.sit-hint { margin-top: 1px; }
 .covers-edit { display: flex; align-items: center; gap: 6px; margin-top: 2px; }
 .covers-edit input { flex: 1; min-width: 20ch; }
 tr.wildcard td.name { border-left: 2px solid var(--accent-soft); }

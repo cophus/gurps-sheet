@@ -1,6 +1,6 @@
 import { html, render, useState, useEffect, useRef, useCallback } from '../vendor/preact-htm.module.js';
-import { blankCharacter, normalize, toGCS, parseCharacterFile, fileNameFor, newId } from './model.js';
-import { loadDescriptions } from './library.js';
+import { blankCharacter, normalize, toGCS, parseCharacterFile, fileNameFor, newId, refreshWildcards } from './model.js';
+import { loadDescriptions, loadKind } from './library.js';
 import { compute } from './rules.js';
 import { AppCtx, Menu, downloadBlob, pickFile, cls } from './ui/common.js';
 import { Sheet } from './ui/sheet.js';
@@ -123,6 +123,19 @@ function App() {
   };
 
   const cur = active ? get(active) : null;
+
+  // Bring wildcard skills saved with the old, too-broad cover lists up to date.
+  useEffect(() => {
+    const ch = cur;
+    if (!ch?.skills?.some((sk) => sk.wildcard_covers && !('wildcard_situational' in sk))) return;
+    loadKind('skills').then((rows) => {
+      const n = refreshWildcards(ch, rows);
+      if (!n) return;
+      persist(ch);
+      setTick((t) => t + 1);
+      notify(`Updated ${n} wildcard skill${n > 1 ? 's' : ''} to the corrected cover lists`);
+    }).catch(() => {});
+  }, [active]);
 
   const saveFile = () => {
     if (!cur) return;

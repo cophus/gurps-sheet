@@ -1,0 +1,2369 @@
+{
+ "file_type": "character",
+ "version": 5,
+ "id": "czaTNyduzhJTuOOz4",
+ "total_points": 250,
+ "points_record": [
+  {
+   "when": "2026-12-02T17:43:54.521Z",
+   "points": 250,
+   "reason": "Initial points"
+  }
+ ],
+ "profile": {
+  "name": "Brenna Ashford",
+  "player_name": "Colin",
+  "age": "27",
+  "height": "5'8\"",
+  "weight": "140 lb",
+  "SM": 0,
+  "tech_level": "3",
+  "gender": "Female",
+  "hair": "Red",
+  "eyes": "Green",
+  "skin": "",
+  "handedness": "",
+  "religion": "",
+  "title": "",
+  "organization": ""
+ },
+ "attributes": [
+  {
+   "attr_id": "st",
+   "adj": 2
+  },
+  {
+   "attr_id": "dx",
+   "adj": 3
+  },
+  {
+   "attr_id": "iq",
+   "adj": 2
+  },
+  {
+   "attr_id": "ht",
+   "adj": 1
+  },
+  {
+   "attr_id": "hp",
+   "adj": 2
+  },
+  {
+   "attr_id": "will",
+   "adj": 0
+  },
+  {
+   "attr_id": "per",
+   "adj": 1
+  },
+  {
+   "attr_id": "fp",
+   "adj": 0
+  },
+  {
+   "attr_id": "basic_speed",
+   "adj": 0
+  },
+  {
+   "attr_id": "basic_move",
+   "adj": 0
+  }
+ ],
+ "traits": [
+  {
+   "id": "tVGwDGxK5tPsIMe5E",
+   "name": "Combat Reflexes",
+   "reference": "B43",
+   "local_notes": "Never freeze",
+   "tags": [
+    "Advantage",
+    "Mental"
+   ],
+   "prereqs": {
+    "type": "prereq_list",
+    "all": true,
+    "prereqs": [
+     {
+      "type": "trait_prereq",
+      "has": false,
+      "name": {
+       "compare": "is",
+       "qualifier": "Enhanced Time Sense"
+      }
+     }
+    ]
+   },
+   "base_points": 15,
+   "features": [
+    {
+     "type": "skill_bonus",
+     "selection_type": "skills_with_name",
+     "name": {
+      "compare": "starts_with",
+      "qualifier": "fast-draw"
+     },
+     "amount": 1
+    },
+    {
+     "type": "attribute_bonus",
+     "attribute": "dodge",
+     "amount": 1
+    },
+    {
+     "type": "attribute_bonus",
+     "attribute": "parry",
+     "amount": 1
+    },
+    {
+     "type": "attribute_bonus",
+     "attribute": "block",
+     "amount": 1
+    },
+    {
+     "type": "attribute_bonus",
+     "attribute": "fright_check",
+     "amount": 2
+    },
+    {
+     "type": "conditional_modifier",
+     "situation": "on all IQ rolls to wake up or to recover from surprise or mental stun",
+     "amount": 6
+    },
+    {
+     "type": "conditional_modifier",
+     "situation": "to initiative rolls for your side (+2 if you are the leader)",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "id": "tCSVBqOFQMUpy7bXQ",
+   "name": "Magery",
+   "reference": "B66",
+   "tags": [
+    "Advantage",
+    "Mental",
+    "Supernatural"
+   ],
+   "modifiers": [
+    {
+     "id": "mtwqU3fcOaem8bFIH",
+     "name": "Dance",
+     "cost_adj": "-40%",
+     "affects": "levels_only",
+     "disabled": true
+    },
+    {
+     "id": "mG_rA5DrXWcLN8dZF",
+     "name": "Dark-Aspected",
+     "cost_adj": "-50%",
+     "affects": "levels_only",
+     "disabled": true
+    },
+    {
+     "id": "meoXcTrcKPP1HMolT",
+     "name": "Day-Aspected",
+     "cost_adj": "-40%",
+     "affects": "levels_only",
+     "disabled": true
+    },
+    {
+     "id": "mJoCDS10Dkj6fKZT-",
+     "name": "Musical",
+     "cost_adj": "-50%",
+     "affects": "levels_only",
+     "disabled": true
+    },
+    {
+     "id": "mwfZ4hw25U-iVWCdM",
+     "name": "Night-Aspected",
+     "cost_adj": "-40%",
+     "affects": "levels_only",
+     "disabled": true
+    },
+    {
+     "id": "mN8R9OfbWfzCzuG3Z",
+     "name": "One College",
+     "local_notes": "@College@",
+     "cost_adj": "-40%",
+     "affects": "levels_only",
+     "disabled": true
+    },
+    {
+     "id": "mPWIeUq0LCgtchmGn",
+     "name": "Solitary",
+     "cost_adj": "-40%",
+     "affects": "levels_only",
+     "disabled": true
+    },
+    {
+     "id": "m9blqDrTqxaidYCW2",
+     "name": "Song",
+     "cost_adj": "-40%",
+     "affects": "levels_only",
+     "disabled": true
+    }
+   ],
+   "base_points": 5,
+   "points_per_level": 10,
+   "features": [
+    {
+     "type": "spell_bonus",
+     "match": "all_colleges",
+     "amount": 1,
+     "per_level": true
+    },
+    {
+     "type": "skill_bonus",
+     "selection_type": "skills_with_name",
+     "name": {
+      "compare": "is",
+      "qualifier": "thaumatology"
+     },
+     "amount": 1,
+     "per_level": true
+    }
+   ],
+   "can_level": true,
+   "levels": 2
+  },
+  {
+   "id": "tTl3mk98ibKyznmJM",
+   "name": "Appearance",
+   "reference": "B21",
+   "tags": [
+    "Advantage",
+    "Physical"
+   ],
+   "modifiers": [
+    {
+     "id": "m6eUyZS9w6DPZKvxq",
+     "name": "Attractive",
+     "reference": "B21",
+     "cost_adj": "4",
+     "features": [
+      {
+       "type": "reaction_bonus",
+       "situation": "from others",
+       "amount": 1
+      }
+     ],
+     "disabled": false
+    },
+    {
+     "id": "mamcYOmhTN9VaJdgB",
+     "name": "Average",
+     "reference": "B21",
+     "disabled": true
+    },
+    {
+     "id": "mH_LYQLrb3U6qrz5M",
+     "name": "Beautiful",
+     "reference": "B21",
+     "cost_adj": "12",
+     "features": [
+      {
+       "type": "reaction_bonus",
+       "situation": "from those attracted to members of your sex, +2 from everyone else",
+       "amount": 4
+      }
+     ],
+     "disabled": true
+    },
+    {
+     "id": "mUCaarOQ6aISZsLi8",
+     "name": "Beautiful (Androgynous)",
+     "reference": "B21",
+     "cost_adj": "12",
+     "features": [
+      {
+       "type": "reaction_bonus",
+       "situation": "from others",
+       "amount": 3
+      }
+     ],
+     "disabled": true
+    },
+    {
+     "id": "mhdlbPNUuppB7jcfS",
+     "name": "Beautiful (Impressive)",
+     "reference": "B21",
+     "cost_adj": "12",
+     "features": [
+      {
+       "type": "reaction_bonus",
+       "situation": "from others",
+       "amount": 3
+      }
+     ],
+     "disabled": true
+    },
+    {
+     "id": "mIQ2vw3Pazczpo4PF",
+     "name": "Handsome",
+     "reference": "B21",
+     "cost_adj": "12",
+     "features": [
+      {
+       "type": "reaction_bonus",
+       "situation": "from those attracted to members of your sex, +2 from everyone else",
+       "amount": 4
+      }
+     ],
+     "disabled": true
+    },
+    {
+     "id": "m10UesvCiYq8yk2o-",
+     "name": "Handsome (Androgynous)",
+     "reference": "B21",
+     "cost_adj": "12",
+     "features": [
+      {
+       "type": "reaction_bonus",
+       "situation": "from others",
+       "amount": 3
+      }
+     ],
+     "disabled": true
+    },
+    {
+     "id": "m0WR8xNMlkd_ndeEs",
+     "name": "Handsome (Impressive)",
+     "reference": "B21",
+     "cost_adj": "12",
+     "features": [
+      {
+       "type": "reaction_bonus",
+       "situation": "from others",
+       "amount": 3
+      }
+     ],
+     "disabled": true
+    },
+    {
+     "id": "mDp-CMUBUVvEib4lD",
+     "name": "Hideous",
+     "reference": "B21,B202",
+     "cost_adj": "-16",
+     "features": [
+      {
+       "type": "skill_bonus",
+       "selection_type": "skills_with_name",
+       "name": {
+        "compare": "is",
+        "qualifier": "Intimidation"
+       },
+       "amount": 2
+      },
+      {
+       "type": "reaction_bonus",
+       "situation": "from others",
+       "amount": -4
+      }
+     ],
+     "disabled": true
+    },
+    {
+     "id": "mwU_PPC4K1kG2jw2D",
+     "name": "Horrific",
+     "reference": "B21,B202",
+     "cost_adj": "-24",
+     "features": [
+      {
+       "type": "skill_bonus",
+       "selection_type": "skills_with_name",
+       "name": {
+        "compare": "is",
+        "qualifier": "Intimidation"
+       },
+       "amount": 4
+      },
+      {
+       "type": "reaction_bonus",
+       "situation": "from others",
+       "amount": -6
+      }
+     ],
+     "disabled": true
+    },
+    {
+     "id": "m5QGxJiQW4E_IfiyG",
+     "name": "Impressive",
+     "reference": "B21",
+     "disabled": true
+    },
+    {
+     "id": "mChcH2ofF_baKWTw-",
+     "name": "Monstrous",
+     "reference": "B21,B202",
+     "cost_adj": "-20",
+     "features": [
+      {
+       "type": "skill_bonus",
+       "selection_type": "skills_with_name",
+       "name": {
+        "compare": "is",
+        "qualifier": "Intimidation"
+       },
+       "amount": 3
+      },
+      {
+       "type": "reaction_bonus",
+       "situation": "from others",
+       "amount": -5
+      }
+     ],
+     "disabled": true
+    },
+    {
+     "id": "m5t2WnjBmNr7fPjv4",
+     "name": "Off-the-Shelf Looks",
+     "reference": "B21",
+     "local_notes": "Halves the usual reaction bonus - adjust manually",
+     "cost_adj": "-50%",
+     "disabled": true
+    },
+    {
+     "id": "mO0YBr_9_G2W6AjL3",
+     "name": "Transcendent",
+     "reference": "B21",
+     "cost_adj": "20",
+     "features": [
+      {
+       "type": "reaction_bonus",
+       "situation": "from those attracted to members of your sex, +2 from everyone else. Exception: Members of the same sex with reason to dislike you (more than -4 in reaction penalties regardless of bonuses) resent your good looks and react at -2 instead.",
+       "amount": 8
+      }
+     ],
+     "disabled": true
+    },
+    {
+     "id": "m92ChCxM8fIJFBLMw",
+     "name": "Transcendent (Androgynous)",
+     "reference": "B21",
+     "cost_adj": "20",
+     "features": [
+      {
+       "type": "reaction_bonus",
+       "situation": "from others",
+       "amount": 5
+      }
+     ],
+     "disabled": true
+    },
+    {
+     "id": "mCyLNDrSD3lwB5ymp",
+     "name": "Transcendent (Impressive)",
+     "reference": "B21",
+     "cost_adj": "20",
+     "features": [
+      {
+       "type": "reaction_bonus",
+       "situation": "from others",
+       "amount": 5
+      }
+     ],
+     "disabled": true
+    },
+    {
+     "id": "mOgWxFuRVbVwqEKwT",
+     "name": "Ugly",
+     "reference": "B21",
+     "cost_adj": "-8",
+     "features": [
+      {
+       "type": "reaction_bonus",
+       "situation": "from others",
+       "amount": -2
+      }
+     ],
+     "disabled": true
+    },
+    {
+     "id": "m2ifyKuECCiKgM-4Z",
+     "name": "Unattractive",
+     "reference": "B21",
+     "cost_adj": "-4",
+     "features": [
+      {
+       "type": "reaction_bonus",
+       "situation": "from others",
+       "amount": -1
+      }
+     ],
+     "disabled": true
+    },
+    {
+     "id": "mmkph7Dde7dFWEs4t",
+     "name": "Universal",
+     "reference": "B21",
+     "cost_adj": "25%",
+     "disabled": true
+    },
+    {
+     "id": "mZQyMA2gJHM05_Wwk",
+     "name": "Very Beautiful",
+     "reference": "B21",
+     "cost_adj": "16",
+     "features": [
+      {
+       "type": "reaction_bonus",
+       "situation": "from those attracted to members of your sex, +2 from everyone else. Exception: Members of the same sex with reason to dislike you (more than -4 in reaction penalties regardless of bonuses) resent your good looks and react at -2 instead.",
+       "amount": 6
+      }
+     ],
+     "disabled": true
+    },
+    {
+     "id": "mui1zNROmPDUd2KBj",
+     "name": "Very Beautiful (Androgynous)",
+     "reference": "B21",
+     "cost_adj": "16",
+     "features": [
+      {
+       "type": "reaction_bonus",
+       "situation": "from others",
+       "amount": 4
+      }
+     ],
+     "disabled": true
+    },
+    {
+     "id": "mhdKETgw48O9PQIPK",
+     "name": "Very Beautiful (Impressive)",
+     "reference": "B21",
+     "cost_adj": "16",
+     "features": [
+      {
+       "type": "reaction_bonus",
+       "situation": "from others",
+       "amount": 4
+      }
+     ],
+     "disabled": true
+    },
+    {
+     "id": "mgxWUcYSixy56Yrr4",
+     "name": "Very Handsome",
+     "reference": "B21",
+     "cost_adj": "16",
+     "features": [
+      {
+       "type": "reaction_bonus",
+       "situation": "from those attracted to members of your sex, +2 from everyone else. Exception: Members of the same sex with reason to dislike you (more than -4 in reaction penalties regardless of bonuses) resent your good looks and react at -2 instead.",
+       "amount": 6
+      }
+     ],
+     "disabled": true
+    },
+    {
+     "id": "mfpMU_-AGSyMIzBQW",
+     "name": "Very Handsome (Androgynous)",
+     "reference": "B21",
+     "cost_adj": "16",
+     "features": [
+      {
+       "type": "reaction_bonus",
+       "situation": "from others",
+       "amount": 4
+      }
+     ],
+     "disabled": true
+    },
+    {
+     "id": "m2vNtTTepCl5vzjAE",
+     "name": "Very Handsome (Impressive)",
+     "reference": "B21",
+     "cost_adj": "16",
+     "features": [
+      {
+       "type": "reaction_bonus",
+       "situation": "from others",
+       "amount": 4
+      }
+     ],
+     "disabled": true
+    }
+   ]
+  },
+  {
+   "id": "tOKGHKxJkRFvLH9w2",
+   "name": "Language: @Language@",
+   "reference": "B24",
+   "tags": [
+    "Advantage",
+    "Language",
+    "Mental"
+   ],
+   "prereqs": {
+    "type": "prereq_list",
+    "all": true,
+    "prereqs": [
+     {
+      "type": "trait_prereq",
+      "has": false,
+      "name": {
+       "compare": "is",
+       "qualifier": "Language Talent"
+      },
+      "level": {
+       "compare": "at_least"
+      }
+     }
+    ]
+   },
+   "modifiers": [
+    {
+     "id": "m90gyWfoFCwhuguRP",
+     "name": "Native",
+     "reference": "B23",
+     "cost_adj": "-6",
+     "disabled": false
+    },
+    {
+     "id": "mV0rSv1Gy7ewmWN9R",
+     "name": "Spoken",
+     "reference": "B24",
+     "local_notes": "None",
+     "disabled": true
+    },
+    {
+     "id": "mug1KQtWB_7W1tX4Y",
+     "name": "Spoken",
+     "reference": "B24",
+     "local_notes": "Broken",
+     "cost_adj": "1",
+     "disabled": true
+    },
+    {
+     "id": "mgrc2vgOzAxWOZZkh",
+     "name": "Spoken",
+     "reference": "B24",
+     "local_notes": "Accented",
+     "cost_adj": "2",
+     "disabled": true
+    },
+    {
+     "id": "mwuNCQGVTYqtk7HoN",
+     "name": "Spoken",
+     "reference": "B24",
+     "local_notes": "Native",
+     "cost_adj": "3",
+     "disabled": false
+    },
+    {
+     "id": "ms1sy-pok847luQ-Z",
+     "name": "Written",
+     "reference": "B24",
+     "local_notes": "None",
+     "disabled": true
+    },
+    {
+     "id": "mvnaY2g__eAf4A1Nq",
+     "name": "Written",
+     "reference": "B24",
+     "local_notes": "Broken",
+     "cost_adj": "1",
+     "disabled": true
+    },
+    {
+     "id": "mqRs0mpk9UnRqT6OY",
+     "name": "Written",
+     "reference": "B24",
+     "local_notes": "Accented",
+     "cost_adj": "2",
+     "disabled": true
+    },
+    {
+     "id": "mHNFSyWAL4HOlu5DK",
+     "name": "Written",
+     "reference": "B24",
+     "local_notes": "Native",
+     "cost_adj": "3",
+     "disabled": false
+    }
+   ],
+   "replacements": {
+    "Language": "Common"
+   }
+  },
+  {
+   "id": "tWh-4B7lSDKZkRuVc",
+   "name": "Language: @Language@",
+   "reference": "B24",
+   "tags": [
+    "Advantage",
+    "Language",
+    "Mental"
+   ],
+   "prereqs": {
+    "type": "prereq_list",
+    "all": true,
+    "prereqs": [
+     {
+      "type": "trait_prereq",
+      "has": false,
+      "name": {
+       "compare": "is",
+       "qualifier": "Language Talent"
+      },
+      "level": {
+       "compare": "at_least"
+      }
+     }
+    ]
+   },
+   "modifiers": [
+    {
+     "id": "m90gyWfoFCwhuguRP",
+     "name": "Native",
+     "reference": "B23",
+     "cost_adj": "-6",
+     "disabled": true
+    },
+    {
+     "id": "mV0rSv1Gy7ewmWN9R",
+     "name": "Spoken",
+     "reference": "B24",
+     "local_notes": "None",
+     "disabled": true
+    },
+    {
+     "id": "mug1KQtWB_7W1tX4Y",
+     "name": "Spoken",
+     "reference": "B24",
+     "local_notes": "Broken",
+     "cost_adj": "1",
+     "disabled": true
+    },
+    {
+     "id": "mgrc2vgOzAxWOZZkh",
+     "name": "Spoken",
+     "reference": "B24",
+     "local_notes": "Accented",
+     "cost_adj": "2"
+    },
+    {
+     "id": "mwuNCQGVTYqtk7HoN",
+     "name": "Spoken",
+     "reference": "B24",
+     "local_notes": "Native",
+     "cost_adj": "3",
+     "disabled": true
+    },
+    {
+     "id": "ms1sy-pok847luQ-Z",
+     "name": "Written",
+     "reference": "B24",
+     "local_notes": "None",
+     "disabled": true
+    },
+    {
+     "id": "mvnaY2g__eAf4A1Nq",
+     "name": "Written",
+     "reference": "B24",
+     "local_notes": "Broken",
+     "cost_adj": "1",
+     "disabled": true
+    },
+    {
+     "id": "mqRs0mpk9UnRqT6OY",
+     "name": "Written",
+     "reference": "B24",
+     "local_notes": "Accented",
+     "cost_adj": "2"
+    },
+    {
+     "id": "mHNFSyWAL4HOlu5DK",
+     "name": "Written",
+     "reference": "B24",
+     "local_notes": "Native",
+     "cost_adj": "3",
+     "disabled": true
+    }
+   ],
+   "replacements": {
+    "Language": "Elvish"
+   }
+  },
+  {
+   "id": "t0QYasqMUgXS5Ord-",
+   "name": "Bad Temper",
+   "reference": "B124",
+   "tags": [
+    "Disadvantage",
+    "Mental"
+   ],
+   "cr": 9,
+   "base_points": -10
+  },
+  {
+   "id": "t57Lx3x8d5bvWt5tV",
+   "name": "Struggling",
+   "reference": "B25, L8, DFA67, DW33",
+   "local_notes": "Starting wealth is ½ normal",
+   "tags": [
+    "Disadvantage",
+    "Social",
+    "Wealth"
+   ],
+   "prereqs": {
+    "type": "prereq_list",
+    "all": true,
+    "prereqs": [
+     {
+      "type": "trait_prereq",
+      "has": false,
+      "name": {
+       "compare": "is",
+       "qualifier": "Average Wealth"
+      }
+     },
+     {
+      "type": "trait_prereq",
+      "has": false,
+      "name": {
+       "compare": "is",
+       "qualifier": "Dead Broke"
+      }
+     },
+     {
+      "type": "trait_prereq",
+      "has": false,
+      "name": {
+       "compare": "is",
+       "qualifier": "Poor"
+      }
+     },
+     {
+      "type": "trait_prereq",
+      "has": false,
+      "name": {
+       "compare": "is",
+       "qualifier": "Comfortable Wealth"
+      }
+     },
+     {
+      "type": "trait_prereq",
+      "has": false,
+      "name": {
+       "compare": "is",
+       "qualifier": "Wealthy"
+      }
+     },
+     {
+      "type": "trait_prereq",
+      "has": false,
+      "name": {
+       "compare": "is",
+       "qualifier": "Very Wealthy"
+      }
+     },
+     {
+      "type": "trait_prereq",
+      "has": false,
+      "name": {
+       "compare": "is",
+       "qualifier": "Filthy Rich"
+      }
+     },
+     {
+      "type": "trait_prereq",
+      "has": false,
+      "name": {
+       "compare": "is",
+       "qualifier": "Multimillionaire"
+      }
+     }
+    ]
+   },
+   "base_points": -10
+  },
+  {
+   "id": "tgmlFnGt3oL7G_VCp",
+   "name": "Sense of Duty",
+   "reference": "B153",
+   "tags": [
+    "Disadvantage",
+    "Mental"
+   ],
+   "modifiers": [
+    {
+     "id": "mPXh9bViF7QwKSzYw",
+     "name": "Friends and Companions",
+     "reference": "B153",
+     "cost_adj": "-5",
+     "disabled": true
+    },
+    {
+     "id": "mwxvgnBkfhBxJ4-dh",
+     "name": "@Small Group@",
+     "reference": "B153",
+     "cost_adj": "-5",
+     "disabled": true
+    },
+    {
+     "id": "mE5uHMzBSZxeKzf7e",
+     "name": "@Individual@",
+     "reference": "B153",
+     "cost_adj": "-2",
+     "disabled": true
+    },
+    {
+     "id": "mLr731HZyjfGK5JH-",
+     "name": "@Large Group@",
+     "reference": "B153",
+     "cost_adj": "-10",
+     "disabled": true
+    },
+    {
+     "id": "moAVEJ7So3XqB24fR",
+     "name": "@Entire Race@",
+     "reference": "B153",
+     "cost_adj": "-15",
+     "disabled": true
+    },
+    {
+     "id": "mFLQKSoN1m_9Im9U_",
+     "name": "Every Living Being",
+     "reference": "B153",
+     "cost_adj": "-20",
+     "disabled": true
+    }
+   ]
+  }
+ ],
+ "skills": [
+  {
+   "id": "svPsllWaVYR2rF0iA",
+   "name": "Broadsword",
+   "reference": "B208",
+   "tags": [
+    "Combat",
+    "Melee Combat",
+    "Weapon"
+   ],
+   "difficulty": "dx/a",
+   "defaults": [
+    {
+     "type": "skill",
+     "name": {
+      "compare": "is",
+      "qualifier": "Force Sword"
+     },
+     "modifier": -4
+    },
+    {
+     "type": "skill",
+     "name": {
+      "compare": "is",
+      "qualifier": "Rapier"
+     },
+     "modifier": -4
+    },
+    {
+     "type": "skill",
+     "name": {
+      "compare": "is",
+      "qualifier": "Saber"
+     },
+     "modifier": -4
+    },
+    {
+     "type": "skill",
+     "name": {
+      "compare": "is",
+      "qualifier": "Shortsword"
+     },
+     "modifier": -2
+    },
+    {
+     "type": "skill",
+     "name": {
+      "compare": "is",
+      "qualifier": "Two-Handed Sword"
+     },
+     "modifier": -4
+    },
+    {
+     "type": "dx",
+     "modifier": -5
+    }
+   ],
+   "points": 2
+  },
+  {
+   "id": "sh1lyqjByPTWfQctM",
+   "name": "Shortsword",
+   "reference": "B209",
+   "tags": [
+    "Combat",
+    "Melee Combat",
+    "Weapon"
+   ],
+   "difficulty": "dx/a",
+   "defaults": [
+    {
+     "type": "skill",
+     "name": {
+      "compare": "is",
+      "qualifier": "Broadsword"
+     },
+     "modifier": -2
+    },
+    {
+     "type": "skill",
+     "name": {
+      "compare": "is",
+      "qualifier": "Force Sword"
+     },
+     "modifier": -4
+    },
+    {
+     "type": "skill",
+     "name": {
+      "compare": "is",
+      "qualifier": "Jitte/Sai"
+     },
+     "modifier": -3
+    },
+    {
+     "type": "skill",
+     "name": {
+      "compare": "is",
+      "qualifier": "Knife"
+     },
+     "modifier": -4
+    },
+    {
+     "type": "skill",
+     "name": {
+      "compare": "is",
+      "qualifier": "Saber"
+     },
+     "modifier": -4
+    },
+    {
+     "type": "skill",
+     "name": {
+      "compare": "is",
+      "qualifier": "Smallsword"
+     },
+     "modifier": -4
+    },
+    {
+     "type": "skill",
+     "name": {
+      "compare": "is",
+      "qualifier": "Tonfa"
+     },
+     "modifier": -3
+    },
+    {
+     "type": "dx",
+     "modifier": -5
+    }
+   ],
+   "points": 2
+  },
+  {
+   "id": "s9QcFOX3GPTTxJk7J",
+   "name": "Bow",
+   "reference": "B182",
+   "tags": [
+    "Combat",
+    "Ranged Combat",
+    "Weapon"
+   ],
+   "difficulty": "dx/a",
+   "defaults": [
+    {
+     "type": "dx",
+     "modifier": -5
+    }
+   ],
+   "points": 2
+  },
+  {
+   "id": "sd0Tu8OQA6Ae4k7of",
+   "name": "Stealth",
+   "reference": "B222",
+   "tags": [
+    "Criminal",
+    "Police",
+    "Spy",
+    "Street"
+   ],
+   "difficulty": "dx/a",
+   "encumbrance_penalty_multiplier": 1,
+   "defaults": [
+    {
+     "type": "iq",
+     "modifier": -5
+    },
+    {
+     "type": "dx",
+     "modifier": -5
+    }
+   ],
+   "points": 2
+  },
+  {
+   "id": "sJUgwxcnFzJWYffdo",
+   "name": "Climbing",
+   "reference": "B183",
+   "tags": [
+    "Athletic",
+    "Criminal",
+    "Exploration",
+    "Outdoor",
+    "Street"
+   ],
+   "difficulty": "dx/a",
+   "encumbrance_penalty_multiplier": 1,
+   "defaults": [
+    {
+     "type": "dx",
+     "modifier": -5
+    }
+   ],
+   "points": 2
+  },
+  {
+   "id": "s3Vk9RJS_lFWgdlK8",
+   "name": "Swimming",
+   "reference": "B224",
+   "tags": [
+    "Athletic",
+    "Exploration",
+    "Outdoor"
+   ],
+   "difficulty": "ht/e",
+   "encumbrance_penalty_multiplier": 2,
+   "defaults": [
+    {
+     "type": "ht",
+     "modifier": -4
+    }
+   ],
+   "points": 2
+  },
+  {
+   "id": "s5Se1DaR6U9B2S5iJ",
+   "name": "Riding",
+   "reference": "B217",
+   "tags": [
+    "Animal"
+   ],
+   "specialization": "@Specialty@",
+   "difficulty": "dx/a",
+   "defaults": [
+    {
+     "type": "dx",
+     "modifier": -5
+    },
+    {
+     "type": "skill",
+     "name": {
+      "compare": "is",
+      "qualifier": "Animal Handling"
+     },
+     "specialization": {
+      "compare": "is",
+      "qualifier": "@Specialty@"
+     },
+     "modifier": -3
+    }
+   ],
+   "points": 2,
+   "replacements": {
+    "Specialty": "Woodlands"
+   }
+  },
+  {
+   "id": "sXYquZgbehGWAfPaN",
+   "name": "Survival",
+   "reference": "B223",
+   "tags": [
+    "Exploration",
+    "Outdoor"
+   ],
+   "specialization": "@Any Aquatic@",
+   "difficulty": "per/a",
+   "defaults": [
+    {
+     "type": "per",
+     "modifier": -5
+    },
+    {
+     "type": "skill",
+     "name": {
+      "compare": "is",
+      "qualifier": "Naturalist"
+     },
+     "modifier": -3
+    },
+    {
+     "type": "skill",
+     "name": {
+      "compare": "is",
+      "qualifier": "Survival"
+     },
+     "specialization": {
+      "compare": "is",
+      "qualifier": "Bank"
+     },
+     "modifier": -4
+    },
+    {
+     "type": "skill",
+     "name": {
+      "compare": "is",
+      "qualifier": "Survival"
+     },
+     "specialization": {
+      "compare": "is",
+      "qualifier": "Deep Ocean Vent"
+     },
+     "modifier": -4
+    },
+    {
+     "type": "skill",
+     "name": {
+      "compare": "is",
+      "qualifier": "Survival"
+     },
+     "specialization": {
+      "compare": "is",
+      "qualifier": "Fresh-Water Lake"
+     },
+     "modifier": -4
+    },
+    {
+     "type": "skill",
+     "name": {
+      "compare": "is",
+      "qualifier": "Survival"
+     },
+     "specialization": {
+      "compare": "is",
+      "qualifier": "Open Ocean"
+     },
+     "modifier": -4
+    },
+    {
+     "type": "skill",
+     "name": {
+      "compare": "is",
+      "qualifier": "Survival"
+     },
+     "specialization": {
+      "compare": "is",
+      "qualifier": "Reef"
+     },
+     "modifier": -4
+    },
+    {
+     "type": "skill",
+     "name": {
+      "compare": "is",
+      "qualifier": "Survival"
+     },
+     "specialization": {
+      "compare": "is",
+      "qualifier": "River/Stream"
+     },
+     "modifier": -4
+    },
+    {
+     "type": "skill",
+     "name": {
+      "compare": "is",
+      "qualifier": "Survival"
+     },
+     "specialization": {
+      "compare": "is",
+      "qualifier": "Salt-Water Sea"
+     },
+     "modifier": -4
+    },
+    {
+     "type": "skill",
+     "name": {
+      "compare": "is",
+      "qualifier": "Survival"
+     },
+     "specialization": {
+      "compare": "is",
+      "qualifier": "Tropical Lagoon"
+     },
+     "modifier": -4
+    }
+   ],
+   "points": 2,
+   "replacements": {
+    "Any Aquatic": "Woodlands"
+   }
+  },
+  {
+   "id": "sEKRx6NLYMaBdY35T",
+   "name": "Tracking",
+   "reference": "B226",
+   "tags": [
+    "Exploration",
+    "Outdoor"
+   ],
+   "difficulty": "per/a",
+   "defaults": [
+    {
+     "type": "per",
+     "modifier": -5
+    },
+    {
+     "type": "skill",
+     "name": {
+      "compare": "is",
+      "qualifier": "Naturalist"
+     },
+     "modifier": -5
+    }
+   ],
+   "points": 2
+  },
+  {
+   "id": "sf0jpBr9ttulFDTZ9",
+   "name": "Naturalist",
+   "reference": "B211",
+   "tags": [
+    "Animal",
+    "Exploration",
+    "Natural Science",
+    "Outdoor",
+    "Plant"
+   ],
+   "specialization": "@Planet type@",
+   "difficulty": "iq/h",
+   "defaults": [
+    {
+     "type": "iq",
+     "modifier": -6
+    },
+    {
+     "type": "skill",
+     "name": {
+      "compare": "is",
+      "qualifier": "Biology"
+     },
+     "modifier": -3
+    }
+   ],
+   "points": 2,
+   "replacements": {
+    "Planet type": "Woodlands"
+   }
+  },
+  {
+   "id": "sRrnhlfItznmRD0gm",
+   "name": "Herb Lore",
+   "reference": "B199",
+   "tags": [
+    "Plant"
+   ],
+   "difficulty": "iq/vh",
+   "prereqs": {
+    "type": "prereq_list",
+    "all": true,
+    "prereqs": [
+     {
+      "type": "skill_prereq",
+      "has": true,
+      "name": {
+       "compare": "contains",
+       "qualifier": "naturalist"
+      }
+     }
+    ]
+   },
+   "tech_level": "3",
+   "points": 2
+  },
+  {
+   "id": "sWxcWcvOHieVU9Nt0",
+   "name": "First Aid",
+   "reference": "B195",
+   "tags": [
+    "Everyman",
+    "Medical"
+   ],
+   "difficulty": "iq/e",
+   "defaults": [
+    {
+     "type": "iq",
+     "modifier": -4
+    },
+    {
+     "type": "skill",
+     "name": {
+      "compare": "is",
+      "qualifier": "Esoteric Medicine"
+     }
+    },
+    {
+     "type": "skill",
+     "name": {
+      "compare": "is",
+      "qualifier": "Physician"
+     }
+    },
+    {
+     "type": "skill",
+     "name": {
+      "compare": "is",
+      "qualifier": "Veterinary"
+     },
+     "modifier": -4
+    }
+   ],
+   "tech_level": "3",
+   "points": 2
+  },
+  {
+   "id": "s8pcLdBbMNrtnNGV3",
+   "name": "Thaumatology",
+   "reference": "B225",
+   "tags": [
+    "Magical",
+    "Occult"
+   ],
+   "difficulty": "iq/vh",
+   "defaults": [
+    {
+     "type": "iq",
+     "modifier": -7
+    }
+   ],
+   "points": 2
+  },
+  {
+   "id": "sOHbPJ_0_PMiHq7Ot",
+   "name": "Hidden Lore",
+   "reference": "B199,MA57",
+   "tags": [
+    "Knowledge"
+   ],
+   "specialization": "@Subject@",
+   "difficulty": "iq/a",
+   "points": 2,
+   "replacements": {
+    "Subject": "Woodlands"
+   }
+  },
+  {
+   "id": "s6bDaczhGDG201qSx",
+   "name": "Navigation",
+   "reference": "B211",
+   "tags": [
+    "Exploration",
+    "Outdoor",
+    "Technical",
+    "Vehicle"
+   ],
+   "specialization": "@Environment@",
+   "difficulty": "iq/a",
+   "defaults": [
+    {
+     "type": "skill",
+     "name": {
+      "compare": "is",
+      "qualifier": "Astronomy"
+     },
+     "modifier": -5
+    },
+    {
+     "type": "skill",
+     "name": {
+      "compare": "is",
+      "qualifier": "Navigation"
+     },
+     "specialization": {
+      "compare": "is",
+      "qualifier": "Land"
+     },
+     "modifier": -2
+    },
+    {
+     "type": "skill",
+     "name": {
+      "compare": "is",
+      "qualifier": "Navigation"
+     },
+     "specialization": {
+      "compare": "is",
+      "qualifier": "Sea"
+     },
+     "modifier": -2
+    }
+   ],
+   "tech_level": "3",
+   "points": 2,
+   "replacements": {
+    "Environment": "Woodlands"
+   }
+  },
+  {
+   "id": "sUpldKhc5LpVTRbmr",
+   "name": "Fast-Draw",
+   "reference": "B194,MA56",
+   "tags": [
+    "Combat",
+    "Ranged Combat",
+    "Weapon"
+   ],
+   "specialization": "@Specialization@",
+   "difficulty": "dx/e",
+   "points": 2,
+   "replacements": {
+    "Specialization": "Woodlands"
+   }
+  },
+  {
+   "id": "sh7e_BQ6k5j3vrlWO",
+   "name": "Observation",
+   "reference": "B211",
+   "tags": [
+    "Criminal",
+    "Military",
+    "Police",
+    "Spy",
+    "Street"
+   ],
+   "difficulty": "per/a",
+   "defaults": [
+    {
+     "type": "per",
+     "modifier": -5
+    },
+    {
+     "type": "skill",
+     "name": {
+      "compare": "is",
+      "qualifier": "Shadowing"
+     },
+     "modifier": -5
+    }
+   ],
+   "points": 2
+  },
+  {
+   "id": "sEU8-_B1alH_CAdp7",
+   "name": "Scrounging",
+   "reference": "B218",
+   "tags": [
+    "Criminal",
+    "Street"
+   ],
+   "difficulty": "per/e",
+   "defaults": [
+    {
+     "type": "per",
+     "modifier": -4
+    }
+   ],
+   "points": 2
+  },
+  {
+   "id": "sD6pV6X5ob2jEdkTY",
+   "name": "Streetwise",
+   "reference": "B223",
+   "tags": [
+    "Criminal",
+    "Police",
+    "Social",
+    "Street"
+   ],
+   "difficulty": "iq/a",
+   "defaults": [
+    {
+     "type": "iq",
+     "modifier": -5
+    }
+   ],
+   "points": 2
+  },
+  {
+   "id": "sZL0VBchLy-7nABaW",
+   "name": "Carousing",
+   "reference": "B183",
+   "tags": [
+    "Criminal",
+    "Social",
+    "Street"
+   ],
+   "difficulty": "ht/e",
+   "defaults": [
+    {
+     "type": "ht",
+     "modifier": -4
+    }
+   ],
+   "points": 2
+  },
+  {
+   "id": "svbouY9El5ypOa9wX",
+   "name": "Savoir-Faire",
+   "reference": "B218,MA59",
+   "tags": [
+    "Knowledge",
+    "Social"
+   ],
+   "specialization": "@Social group@",
+   "difficulty": "iq/e",
+   "defaults": [
+    {
+     "type": "iq",
+     "modifier": -4
+    },
+    {
+     "type": "skill",
+     "name": {
+      "compare": "is",
+      "qualifier": "Games"
+     },
+     "modifier": -3
+    }
+   ],
+   "points": 2,
+   "replacements": {
+    "Social group": "Woodlands"
+   }
+  },
+  {
+   "id": "s4REnkP-XAXoBTvVw",
+   "name": "Leadership",
+   "reference": "B204",
+   "tags": [
+    "Military",
+    "Social"
+   ],
+   "difficulty": "iq/a",
+   "defaults": [
+    {
+     "type": "iq",
+     "modifier": -5
+    }
+   ],
+   "points": 2
+  },
+  {
+   "id": "sA4NfpkO7U6uELP8Y",
+   "name": "Tactics",
+   "reference": "B224,MA60",
+   "tags": [
+    "Military",
+    "Police"
+   ],
+   "difficulty": "iq/h",
+   "defaults": [
+    {
+     "type": "iq",
+     "modifier": -6
+    },
+    {
+     "type": "skill",
+     "name": {
+      "compare": "is",
+      "qualifier": "Strategy"
+     },
+     "modifier": -6
+    }
+   ],
+   "points": 2
+  },
+  {
+   "id": "s9snDwa2_Jy243oW6",
+   "name": "Gesture",
+   "reference": "B198",
+   "tags": [
+    "Social"
+   ],
+   "difficulty": "iq/e",
+   "defaults": [
+    {
+     "type": "iq",
+     "modifier": -4
+    }
+   ],
+   "points": 2
+  },
+  {
+   "id": "s-wgGg5C0hASWUKO8",
+   "name": "Jumping",
+   "reference": "B203,MA57",
+   "tags": [
+    "Athletic"
+   ],
+   "difficulty": "dx/e",
+   "points": 2
+  },
+  {
+   "id": "sfNXcA1kGztUuP86v",
+   "name": "Running",
+   "reference": "B218",
+   "tags": [
+    "Athletic"
+   ],
+   "difficulty": "ht/a",
+   "defaults": [
+    {
+     "type": "ht",
+     "modifier": -5
+    }
+   ],
+   "points": 2
+  },
+  {
+   "id": "sCMPgZKgvocypKIAJ",
+   "name": "Hiking",
+   "reference": "B200",
+   "tags": [
+    "Athletic",
+    "Exploration",
+    "Outdoor"
+   ],
+   "difficulty": "ht/a",
+   "defaults": [
+    {
+     "type": "ht",
+     "modifier": -5
+    }
+   ],
+   "points": 2
+  },
+  {
+   "id": "spM9Qrngl7Ht6LWs-",
+   "name": "Fishing",
+   "reference": "B195",
+   "tags": [
+    "Exploration",
+    "Outdoor"
+   ],
+   "difficulty": "per/e",
+   "defaults": [
+    {
+     "type": "per",
+     "modifier": -4
+    }
+   ],
+   "points": 2
+  },
+  {
+   "id": "sRUqAPNEFrmIJBnu4",
+   "name": "Shield",
+   "reference": "B220",
+   "tags": [
+    "Combat",
+    "Melee Combat",
+    "Weapon"
+   ],
+   "specialization": "Buckler",
+   "difficulty": "dx/e",
+   "defaults": [
+    {
+     "type": "dx",
+     "modifier": -4
+    },
+    {
+     "type": "skill",
+     "name": {
+      "compare": "is",
+      "qualifier": "Shield"
+     },
+     "specialization": {
+      "compare": "is",
+      "qualifier": "Force"
+     },
+     "modifier": -2
+    }
+   ],
+   "points": 4
+  }
+ ],
+ "spells": [
+  {
+   "id": "pXk8djdkrqy4EEIqp",
+   "name": "Fireball",
+   "reference": "M74",
+   "tags": [
+    "Fire"
+   ],
+   "difficulty": "iq/h",
+   "college": [
+    "Fire"
+   ],
+   "power_source": "Arcane",
+   "spell_class": "Missile",
+   "casting_cost": "1-Magery",
+   "maintenance_cost": "-",
+   "casting_time": "1-3 sec",
+   "duration": "Instant",
+   "prereq_count": 3,
+   "prereqs": {
+    "type": "prereq_list",
+    "all": true,
+    "prereqs": [
+     {
+      "type": "prereq_list",
+      "all": false,
+      "prereqs": [
+       {
+        "type": "trait_prereq",
+        "has": true,
+        "name": {
+         "compare": "is",
+         "qualifier": "magery"
+        },
+        "level": {
+         "compare": "at_least",
+         "qualifier": 1
+        },
+        "notes": {
+         "compare": "does_not_contain",
+         "qualifier": "one college"
+        }
+       },
+       {
+        "type": "trait_prereq",
+        "has": true,
+        "name": {
+         "compare": "is",
+         "qualifier": "magery"
+        },
+        "level": {
+         "compare": "at_least",
+         "qualifier": 1
+        },
+        "notes": {
+         "compare": "contains",
+         "qualifier": "one college (fire)"
+        }
+       }
+      ]
+     },
+     {
+      "type": "spell_prereq",
+      "sub_type": "name",
+      "has": true,
+      "qualifier": {
+       "compare": "is",
+       "qualifier": "shape fire"
+      },
+      "quantity": {
+       "compare": "at_least",
+       "qualifier": 1
+      }
+     },
+     {
+      "type": "spell_prereq",
+      "sub_type": "name",
+      "has": true,
+      "qualifier": {
+       "compare": "is",
+       "qualifier": "create fire"
+      },
+      "quantity": {
+       "compare": "at_least",
+       "qualifier": 1
+      }
+     }
+    ]
+   },
+   "weapons": [
+    {
+     "id": "W0M_VTUU4jfZQ_HMu",
+     "sv": 1,
+     "damage": {
+      "type": "burn/point",
+      "base": "1d"
+     },
+     "accuracy": "1",
+     "range": "25/50",
+     "defaults": [
+      {
+       "type": "dx",
+       "modifier": -4
+      },
+      {
+       "type": "skill",
+       "name": {
+        "compare": "is",
+        "qualifier": "Innate Attack"
+       },
+       "specialization": {
+        "compare": "is",
+        "qualifier": "Projectile"
+       }
+      }
+     ]
+    }
+   ],
+   "points": 2
+  },
+  {
+   "id": "pDEy1WjmIKbvbB7Ce",
+   "name": "Create Fire",
+   "reference": "M72",
+   "tags": [
+    "Fire"
+   ],
+   "difficulty": "iq/h",
+   "college": [
+    "Fire"
+   ],
+   "power_source": "Arcane",
+   "spell_class": "Area",
+   "casting_cost": "2",
+   "maintenance_cost": "Half",
+   "casting_time": "1 sec",
+   "duration": "1 min",
+   "prereq_count": 1,
+   "prereqs": {
+    "type": "prereq_list",
+    "all": false,
+    "prereqs": [
+     {
+      "type": "spell_prereq",
+      "sub_type": "name",
+      "has": true,
+      "qualifier": {
+       "compare": "is",
+       "qualifier": "seek fire"
+      },
+      "quantity": {
+       "compare": "at_least",
+       "qualifier": 1
+      }
+     },
+     {
+      "type": "spell_prereq",
+      "sub_type": "name",
+      "has": true,
+      "qualifier": {
+       "compare": "is",
+       "qualifier": "ignite fire"
+      },
+      "quantity": {
+       "compare": "at_least",
+       "qualifier": 1
+      }
+     }
+    ]
+   },
+   "weapons": [
+    {
+     "id": "wTraaFRUUCVILuDLa",
+     "sv": 1,
+     "damage": {
+      "type": "burn",
+      "base": "1d-1"
+     },
+     "usage": "Area"
+    }
+   ],
+   "points": 1
+  },
+  {
+   "id": "pPfvYLu0pXokd6JSV",
+   "name": "Shape Fire",
+   "reference": "M72",
+   "tags": [
+    "Fire"
+   ],
+   "difficulty": "iq/h",
+   "college": [
+    "Fire"
+   ],
+   "power_source": "Arcane",
+   "spell_class": "Area",
+   "casting_cost": "2",
+   "maintenance_cost": "Half",
+   "casting_time": "1 sec",
+   "duration": "1 min",
+   "prereq_count": 1,
+   "prereqs": {
+    "type": "prereq_list",
+    "all": true,
+    "prereqs": [
+     {
+      "type": "spell_prereq",
+      "sub_type": "name",
+      "has": true,
+      "qualifier": {
+       "compare": "is",
+       "qualifier": "ignite fire"
+      },
+      "quantity": {
+       "compare": "at_least",
+       "qualifier": 1
+      }
+     }
+    ]
+   },
+   "points": 1
+  }
+ ],
+ "equipment": [
+  {
+   "id": "e_-o6jeywe7ujz96U",
+   "description": "Broadsword",
+   "reference": "B271",
+   "tech_level": "2",
+   "tags": [
+    "Melee Weapon"
+   ],
+   "base_value": "500",
+   "base_weight": "3 lb",
+   "weapons": [
+    {
+     "id": "w3Mv6vbbDTfG9tS3J",
+     "sv": 1,
+     "damage": {
+      "type": "cut",
+      "st": "sw",
+      "base": "1"
+     },
+     "strength": "10",
+     "usage": "Swung",
+     "reach": "1",
+     "parry": "0",
+     "defaults": [
+      {
+       "type": "dx",
+       "modifier": -5
+      },
+      {
+       "type": "skill",
+       "name": {
+        "compare": "is",
+        "qualifier": "Force Sword"
+       },
+       "modifier": -4
+      },
+      {
+       "type": "skill",
+       "name": {
+        "compare": "is",
+        "qualifier": "Broadsword"
+       }
+      },
+      {
+       "type": "skill",
+       "name": {
+        "compare": "is",
+        "qualifier": "Rapier"
+       },
+       "modifier": -4
+      },
+      {
+       "type": "skill",
+       "name": {
+        "compare": "is",
+        "qualifier": "Saber"
+       },
+       "modifier": -4
+      },
+      {
+       "type": "skill",
+       "name": {
+        "compare": "is",
+        "qualifier": "Shortsword"
+       },
+       "modifier": -2
+      },
+      {
+       "type": "skill",
+       "name": {
+        "compare": "is",
+        "qualifier": "Two-Handed Sword"
+       },
+       "modifier": -4
+      },
+      {
+       "type": "skill",
+       "name": {
+        "compare": "is",
+        "qualifier": "Sword!"
+       }
+      }
+     ]
+    },
+    {
+     "id": "wiDc84PMNESu6VGl8",
+     "sv": 1,
+     "damage": {
+      "type": "cr",
+      "st": "thr",
+      "base": "1"
+     },
+     "strength": "10",
+     "usage": "Thrust",
+     "reach": "1",
+     "parry": "0",
+     "defaults": [
+      {
+       "type": "dx",
+       "modifier": -5
+      },
+      {
+       "type": "skill",
+       "name": {
+        "compare": "is",
+        "qualifier": "Force Sword"
+       },
+       "modifier": -4
+      },
+      {
+       "type": "skill",
+       "name": {
+        "compare": "is",
+        "qualifier": "Broadsword"
+       }
+      },
+      {
+       "type": "skill",
+       "name": {
+        "compare": "is",
+        "qualifier": "Rapier"
+       },
+       "modifier": -4
+      },
+      {
+       "type": "skill",
+       "name": {
+        "compare": "is",
+        "qualifier": "Saber"
+       },
+       "modifier": -4
+      },
+      {
+       "type": "skill",
+       "name": {
+        "compare": "is",
+        "qualifier": "Shortsword"
+       },
+       "modifier": -2
+      },
+      {
+       "type": "skill",
+       "name": {
+        "compare": "is",
+        "qualifier": "Two-Handed Sword"
+       },
+       "modifier": -4
+      },
+      {
+       "type": "skill",
+       "name": {
+        "compare": "is",
+        "qualifier": "Sword!"
+       }
+      }
+     ]
+    }
+   ],
+   "quantity": 1,
+   "equipped": true
+  },
+  {
+   "id": "eIFDJu7fjUfO1Cp64",
+   "description": "Leather Jacket",
+   "reference": "B283",
+   "local_notes": "Flexible, concealable",
+   "tech_level": "1",
+   "tags": [
+    "Body Armor"
+   ],
+   "base_value": "50",
+   "base_weight": "4 lb",
+   "features": [
+    {
+     "type": "dr_bonus",
+     "locations": [
+      "arm",
+      "torso",
+      "vitals"
+     ],
+     "amount": 1
+    }
+   ],
+   "quantity": 1,
+   "equipped": true
+  },
+  {
+   "id": "e2nofkSxig-x8HKsP",
+   "description": "Composite Bow",
+   "reference": "B275",
+   "tech_level": "1",
+   "tags": [
+    "Missile Weapon"
+   ],
+   "base_value": "900",
+   "base_weight": "4 lb",
+   "weapons": [
+    {
+     "id": "Wwu-TgQXJJzgUhZvL",
+     "sv": 1,
+     "damage": {
+      "type": "imp",
+      "st": "thr",
+      "base": "3"
+     },
+     "strength": "10†",
+     "accuracy": "3",
+     "range": "x20/x25",
+     "rate_of_fire": "1",
+     "shots": "1(2)",
+     "bulk": "-7",
+     "defaults": [
+      {
+       "type": "dx",
+       "modifier": -5
+      },
+      {
+       "type": "skill",
+       "name": {
+        "compare": "is",
+        "qualifier": "Bow"
+       }
+      }
+     ]
+    }
+   ],
+   "rated_strength": 10,
+   "quantity": 1,
+   "equipped": true
+  },
+  {
+   "id": "eHaPtGvb72oeiYidE",
+   "description": "Medium Shield",
+   "reference": "B287",
+   "local_notes": "DR 7, HP 40",
+   "tech_level": "1",
+   "tags": [
+    "Shield"
+   ],
+   "base_value": "60",
+   "base_weight": "15 lb",
+   "weapons": [
+    {
+     "id": "wL8RSbDLhAWX_b_Xr",
+     "sv": 1,
+     "damage": {
+      "type": "cr",
+      "st": "thr"
+     },
+     "usage": "Shield Bash",
+     "reach": "1",
+     "block": "0",
+     "defaults": [
+      {
+       "type": "dx",
+       "modifier": -4
+      },
+      {
+       "type": "skill",
+       "name": {
+        "compare": "is",
+        "qualifier": "Shield"
+       },
+       "specialization": {
+        "compare": "is",
+        "qualifier": "Buckler"
+       }
+      },
+      {
+       "type": "skill",
+       "name": {
+        "compare": "is",
+        "qualifier": "Shield"
+       },
+       "specialization": {
+        "compare": "is",
+        "qualifier": "Force Shield"
+       }
+      },
+      {
+       "type": "skill",
+       "name": {
+        "compare": "is",
+        "qualifier": "Shield"
+       },
+       "specialization": {
+        "compare": "is",
+        "qualifier": "Shield"
+       }
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "type": "conditional_modifier",
+     "situation": "to Dodge, Parry & Block against attacks from the front or shield side",
+     "amount": 2
+    }
+   ],
+   "quantity": 1,
+   "equipped": true
+  },
+  {
+   "id": "eih7Kfdd-mM2GxO-P",
+   "description": "Backpack, Frame",
+   "reference": "B288",
+   "tech_level": "1",
+   "tags": [
+    "Camping and Survival Gear"
+   ],
+   "base_value": "100",
+   "base_weight": "10 lb",
+   "prereqs": {
+    "type": "prereq_list",
+    "all": true,
+    "prereqs": [
+     {
+      "type": "contained_weight_prereq",
+      "has": true,
+      "qualifier": {
+       "compare": "at_most",
+       "qualifier": "100 lb"
+      }
+     }
+    ]
+   },
+   "quantity": 1,
+   "equipped": true
+  },
+  {
+   "id": "ekKGy499jwkrZnPpY",
+   "description": "Personal Basics",
+   "reference": "B288",
+   "local_notes": "Minimum gear for camping: -2 to any Survival roll without it. Includes utensils, tinderbox or flint and steel, towel, etc., as TL permits.",
+   "tech_level": "0",
+   "tags": [
+    "Camping and Survival Gear"
+   ],
+   "base_value": "5",
+   "base_weight": "1 lb",
+   "quantity": 1,
+   "equipped": true
+  }
+ ],
+ "other_equipment": [],
+ "notes": [
+  {
+   "id": "n1",
+   "markdown": "Raised by foresters on the edge of the Greywood, Brenna left home after a wildfire she accidentally started burned half the valley. She is looking for a teacher who can help her control her magic, and she owes a debt to the ranger who pulled her out of the fire."
+  }
+ ],
+ "created_date": "2026-12-02T17:43:54.521Z",
+ "modified_date": "2026-12-02T17:43:54.521Z"
+}

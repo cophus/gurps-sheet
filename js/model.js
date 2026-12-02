@@ -150,6 +150,23 @@ export function fileNameFor(ch, ext) {
   return `${n || 'character'}.${ext}`;
 }
 
+// Wildcards added before their cover lists were curated (Power-Ups 7) have
+// wildcard_covers but no wildcard_situational. Refresh those from the library
+// rows; wildcards saved since then, including any edits, are left alone.
+export function refreshWildcards(ch, rows) {
+  let n = 0;
+  for (const sk of ch.skills || []) {
+    if (!sk.wildcard_covers || 'wildcard_situational' in sk || !String(sk.reference || '').startsWith('PU7:')) continue;
+    const lib = rows.find((r) => r.src === 'PU7' && r.name === sk.name);
+    if (!lib) continue;
+    sk.wildcard_covers = [...lib.wildcard_covers];
+    sk.wildcard_situational = structuredClone(lib.wildcard_situational || []);
+    if (lib.wildcard_note) sk.wildcard_note = lib.wildcard_note;
+    n++;
+  }
+  return n;
+}
+
 export function displayName(entry) {
   const name = resolveName(entry.name ?? entry.description, entry.replacements);
   const spec = entry.specialization ? resolveName(entry.specialization, entry.replacements) : '';

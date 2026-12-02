@@ -211,6 +211,30 @@ export function placeholders(...strings) {
   return out;
 }
 
+// Wildcard coverage (Power-Ups 7). Entries are "Skill" or
+// "Skill (Specialization)"; with no specialization they cover every one.
+export function parseCover(cover) {
+  const m = String(cover).match(/^(.*?)\s*\(([^()]*)\)\s*$/);
+  return m ? { name: m[1].trim(), spec: m[2].trim() } : { name: String(cover).trim(), spec: '' };
+}
+
+// Loose specialization match: case, "&" vs "and", plurals, a trailing
+// "Lore", and a trailing extra word ("Contract" matches "Contract Law").
+const normSpec = (s) => String(s || '').toLowerCase().replace(/&/g, 'and').replace(/\s+/g, ' ').trim()
+  .replace(/ lore$/, '').replace(/s$/, '');
+export function specMatches(want, have) {
+  const a = normSpec(want), b = normSpec(have);
+  return a === b || b.startsWith(`${a} `) || a.startsWith(`${b} `);
+}
+
+// Does a wildcard coverage entry apply to a skill with this name and
+// (resolved) specialization? A skill with no specialization matches by name.
+export function coverMatches(cover, name, spec) {
+  const c = parseCover(cover);
+  if (c.name.toLowerCase() !== String(name || '').trim().toLowerCase()) return false;
+  return !c.spec || !spec || specMatches(c.spec, spec);
+}
+
 // ---------------------------------------------------------------------------
 // Trait costs (B101-117)
 
@@ -474,7 +498,13 @@ export function compute(ch) {
     for (const w of skills) {
       const c = skillCalc[w.id];
       if (!w.wildcard_covers || !c || c.level == null || w.id === exceptId) continue;
-      if (!w.wildcard_covers.some((cn) => matches(crit, cn))) continue;
+      const hit = w.wildcard_covers.some((cn) => {
+        const cv = parseCover(cn);
+        if (!matches(crit, cv.name)) return false;
+        if (!cv.spec || !specCrit?.qualifier) return true;
+        return (specCrit.compare || 'is') === 'is' ? specMatches(cv.spec, specCrit.qualifier) : matches(specCrit, cv.spec);
+      });
+      if (!hit) continue;
       const lv = full ? c.level : c.level - (c.bonus || 0);
       if (best == null || lv > best) best = lv;
     }
@@ -529,18 +559,30 @@ export function compute(ch) {
   }
   // Skills covered by a wildcard use the wildcard's relative level against
   // their own attribute, when that beats what the skill has on its own.
+  // Situational coverage is only listed (c.situational), never applied.
   const wildcards = skills.filter((w) => w.wildcard_covers && skillCalc[w.id]?.level != null);
   for (const sk of skills) {
     if (sk.wildcard_covers) continue;
     const c = skillCalc[sk.id];
     const { attr } = splitDifficulty(sk.difficulty);
     if (!c || !attr) continue;
+    const spec = resolveName(sk.specialization, sk.replacements);
+    const covers = (list) => (list || []).some((cn) => coverMatches(cn, sk.name, spec));
+    const wildLevel = (w) => (attrVal[attr] ?? 10) + skillCalc[w.id].rel;
     for (const w of wildcards) {
-      if (!w.wildcard_covers.some((cn) => cn.toLowerCase() === String(sk.name).toLowerCase())) continue;
-      const wc = skillCalc[w.id];
-      const lv = (attrVal[attr] ?? 10) + wc.rel;
+      if (!covers(w.wildcard_covers)) continue;
+      const lv = wildLevel(w);
       if (c.level == null || lv > c.level) {
         Object.assign(c, { level: lv, rel: lv - (attrVal[attr] ?? 10), attr, fromDefault: false, viaWildcard: w.name });
+      }
+    }
+    for (const w of wildcards) {
+      if (covers(w.wildcard_covers)) continue;
+      const lv = wildLevel(w);
+      if (c.level != null && lv <= c.level) continue;
+      for (const g of w.wildcard_situational || []) {
+        if (!covers(g.skills)) continue;
+        (c.situational ||= []).push({ wildcard: w.name, level: lv, when: g.when });
       }
     }
   }

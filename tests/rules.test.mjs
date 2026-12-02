@@ -1,10 +1,12 @@
 // Run with: node --test tests/
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import {
   attrCost, basicLift, damageFor, skillRelLevel, skillPointsFor, traitCost,
-  parseCostAdj, compute, encumbranceLevel, parseWeight, resolveName,
+  parseCostAdj, compute, encumbranceLevel, parseWeight, resolveName, coverMatches, specMatches,
 } from '../js/rules.js';
+import { refreshWildcards } from '../js/model.js';
 
 const ch = (over = {}) => ({
   version: 5, total_points: 100, profile: {}, attributes: [], traits: [], skills: [], spells: [], equipment: [], other_equipment: [],
@@ -184,4 +186,66 @@ test('wildcard skills (Power-Ups 7)', () => {
   assert.equal(c.skills.g.level, 12); // IQ 12, 24 points = IQ+0
   assert.equal(c.spells.p.level, 9); // Magic! 12 - 3 prerequisites
   assert.equal(c.points.skills, 37);
+});
+
+test('wildcard coverage respects specializations and situations', () => {
+  assert.ok(specMatches('Lead & Tin', 'lead and tin'));
+  assert.ok(specMatches('Demon Lore', 'Demons'));
+  assert.ok(specMatches('Contract', 'Contract Law'));
+  assert.ok(!specMatches('Civil', 'Electrical'));
+  assert.ok(coverMatches('Engineer (Civil)', 'Engineer', 'Civil'));
+  assert.ok(!coverMatches('Engineer (Civil)', 'Engineer', 'Electrical'));
+  assert.ok(coverMatches('Engineer', 'Engineer', 'Electrical'));
+  assert.ok(coverMatches('Esoteric Medicine (Holy)', 'Esoteric Medicine', ''));
+
+  const c = compute(ch({
+    attributes: attrs({ dx: 1 }),
+    skills: [
+      { id: 'b', name: 'Blade!', difficulty: 'dx/w', points: 36, wildcard_covers: ['Broadsword', 'Fast-Draw (Sword)'],
+        wildcard_situational: [{ when: 'Buying or fixing blades', skills: ['Merchant', 'Armoury'] }] },
+      { id: 'a', name: 'Art!', difficulty: 'iq/w', points: 24, wildcard_covers: ['Engineer (Civil)'] },
+      { id: 'm', name: 'Merchant', difficulty: 'iq/a', points: 1 },
+      { id: 'f', name: 'Fast-Draw', specialization: 'Sword', difficulty: 'dx/e', points: 0 },
+      { id: 'k', name: 'Fast-Draw', specialization: 'Knife', difficulty: 'dx/e', points: 0 },
+      { id: 'ec', name: 'Engineer', specialization: '@Field@', replacements: { Field: 'Civil' }, difficulty: 'iq/h', points: 1 },
+      { id: 'ee', name: 'Engineer', specialization: 'Electrical', difficulty: 'iq/h', points: 1 },
+    ],
+  }));
+  assert.equal(c.skills.b.level, 12); // DX 11, 36 points = DX+1
+  assert.equal(c.skills.f.level, 12); // Fast-Draw (Sword) is covered
+  assert.equal(c.skills.k.level, null); // Fast-Draw (Knife) is not
+  assert.equal(c.skills.m.level, 9); // Merchant keeps IQ-1: Blade! covers it only situationally
+  assert.deepEqual(c.skills.m.situational, [{ wildcard: 'Blade!', level: 11, when: 'Buying or fixing blades' }]);
+  assert.equal(c.skills.ec.level, 10); // Engineer (Civil) via Art! at IQ+0
+  assert.equal(c.skills.ec.viaWildcard, 'Art!');
+  assert.equal(c.skills.ee.level, 8); // Engineer (Electrical) keeps IQ-2
+});
+
+test('curated wildcard data names real skills', () => {
+  const wild = JSON.parse(readFileSync(new URL('../data/wildcards.json', import.meta.url)));
+  const skills = JSON.parse(readFileSync(new URL('../data/skills.json', import.meta.url)));
+  const known = new Set(skills.filter((s) => s.src !== 'PU7').map((s) => s.name));
+  const base = (c) => c.replace(/\s*\([^()]*\)\s*$/, '');
+  assert.equal(wild.length, 65);
+  for (const w of wild) {
+    for (const cv of [...w.covers, ...w.situational.flatMap((g) => g.skills)]) assert.ok(known.has(base(cv)), `${w.name}: ${cv}`);
+  }
+  const get = (n) => wild.find((w) => w.name === n);
+  for (const n of ['Main-Gauche', 'Two-Handed Sword']) assert.ok(get('Sword!').covers.includes(n));
+  assert.ok(get('Talker!').covers.includes('Fast-Talk'));
+  assert.ok(!get('Encyclopedist!').covers.some((c) => c.startsWith('Hidden Lore')));
+  assert.ok(!get('Boat!').covers.includes('Submarine'));
+  assert.ok(!get('Blade!').covers.includes('Merchant'));
+
+  // Wildcards saved with the old flat lists pick up the curated ones.
+  const rows = skills.filter((s) => s.src === 'PU7');
+  const old = { skills: [
+    { id: 'x', name: 'Blade!', reference: 'PU7:28', difficulty: 'dx/w', points: 12, wildcard_covers: ['Merchant', 'Broadsword'] },
+    { id: 'y', name: 'Sports!', difficulty: 'dx/w', points: 12, wildcard_covers: ['Skiing'] },
+  ] };
+  assert.equal(refreshWildcards(old, rows), 1);
+  assert.ok(!old.skills[0].wildcard_covers.includes('Merchant'));
+  assert.ok(old.skills[0].wildcard_situational.length > 0);
+  assert.deepEqual(old.skills[1].wildcard_covers, ['Skiing']);
+  assert.equal(refreshWildcards(old, rows), 0);
 });
