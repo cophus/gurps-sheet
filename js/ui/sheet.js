@@ -256,6 +256,9 @@ const CR_LABELS = { 6: '6 (×2)', 9: '9 (×1.5)', 12: '12 (×1)', 15: '15 (×½)
 const fresh = new Set();
 const addFresh = (list, entry) => { fresh.add(entry.id); list.push(entry); };
 const byName = (a, b) => displayName(a).localeCompare(displayName(b), undefined, { sensitivity: 'base' });
+const isWildcard = (s) => splitDifficulty(s.difficulty).diff === 'w' || Boolean(s.wildcard_covers);
+// Regular skills A-Z, then wildcard skills A-Z.
+const skillOrder = (a, b) => isWildcard(a) - isWildcard(b) || byName(a, b);
 
 function CustomBtn({ label = '+ Custom', title, onClick }) {
   return html`<button type="button" class="btn small" title=${title} onClick=${onClick}>${label}</button>`;
@@ -447,7 +450,7 @@ function CoversEditor({ s, update }) {
 
 function Skills({ ch, calc, update }) {
   const [sort, setSort] = useState(true);
-  const rows = sort ? [...ch.skills].sort(byName) : ch.skills;
+  const rows = sort ? [...ch.skills].sort(skillOrder) : ch.skills;
   return html`<${Card} title="Skills" className="skills" id="skills" actions=${html`
       <label class="small muted" title="Sort alphabetically (off: order added)"><input type="checkbox" checked=${sort} onChange=${(e) => setSort(e.target.checked)} /> A–Z</label>
       <${CustomBtn} title="Add your own skill or wildcard skill" onClick=${() => update(() => addFresh(ch.skills, customEntry('skills', '')))} />

@@ -40,6 +40,7 @@ function relLabel(c, entry) {
   return `${name}${c.rel === 0 ? '' : signed(c.rel)}`;
 }
 
+const isWild = (s) => (splitDifficulty(s.difficulty).diff === 'w' || s.wildcard_covers ? 1 : 0);
 const isLang = (t) => /^(Sign )?Language\b/.test(t.name || '');
 const isCulture = (t) => /^Cultural Familiarity/.test(t.name || '');
 
@@ -197,7 +198,8 @@ export async function buildPdf(ch, calc) {
 
   // Skills, then spells, share the skill rows.
   const skillRows = [
-    ...ch.skills.map((s) => ({ name: displayName(s), c: calc.skills[s.id], e: s })),
+    ...[...ch.skills].sort((a, b) => isWild(a) - isWild(b) || displayName(a).localeCompare(displayName(b)))
+      .map((s) => ({ name: displayName(s), c: calc.skills[s.id], e: s })),
     ...ch.spells.map((s) => ({ name: `${displayName(s)} (spell)`, c: { ...calc.spells[s.id], attr: splitDifficulty(s.difficulty).attr }, e: s })),
   ];
   fillRows('skill', skillRows, (r, i) => {

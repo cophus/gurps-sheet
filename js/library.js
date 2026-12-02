@@ -65,7 +65,9 @@ export function search(rows, query, { filter, limit = 2000 } = {}) {
     }
     out.push([s, e]);
   }
-  out.sort((a, b) => a[0] - b[0] || a[1]._sort.localeCompare(b[1]._sort));
+  // Wildcard skills (names ending in "!") go after the regular entries in each rank.
+  const wild = (e) => (e.wildcard_covers || e.wildcard_spells ? 1 : 0);
+  out.sort((a, b) => a[0] - b[0] || wild(a[1]) - wild(b[1]) || a[1]._sort.localeCompare(b[1]._sort));
   const list = out.slice(0, limit).map((x) => x[1]);
   list.total = out.length;
   return list;
