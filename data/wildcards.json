@@ -1,0 +1,1232 @@
+[
+ {
+  "name": "Art!",
+  "attr": "iq",
+  "reference": "PU7:27",
+  "covers": [
+   "Architecture",
+   "Artist",
+   "Camouflage",
+   "Carpentry",
+   "Cartography",
+   "Connoisseur",
+   "Current Affairs",
+   "Engineer",
+   "Jeweler",
+   "Makeup",
+   "Professional Skill",
+   "Smith"
+  ]
+ },
+ {
+  "name": "Assassin!",
+  "attr": "dx",
+  "reference": "PU7:27",
+  "covers": [
+   "Acting",
+   "Camouflage",
+   "Disguise",
+   "Fast-Draw",
+   "Garrote",
+   "Holdout",
+   "Knife",
+   "Poisons",
+   "Shadowing",
+   "Smuggling",
+   "Stealth",
+   "Tracking"
+  ]
+ },
+ {
+  "name": "Barbarian!",
+  "attr": "iq",
+  "reference": "PU7:27",
+  "covers": [
+   "Camouflage",
+   "Disguise",
+   "Fishing",
+   "Hiking",
+   "Mimicry",
+   "Naturalist",
+   "Navigation",
+   "Running",
+   "Survival",
+   "Swimming",
+   "Tracking",
+   "Weather Sense"
+  ]
+ },
+ {
+  "name": "Bard!",
+  "attr": "iq",
+  "reference": "PU7:27",
+  "covers": [
+   "Acting",
+   "Carousing",
+   "Current Affairs",
+   "Detect Lies",
+   "Diplomacy",
+   "Fast-Talk",
+   "Heraldry",
+   "Musical Instrument",
+   "Performance",
+   "Poetry",
+   "Propaganda",
+   "Public Speaking",
+   "Singing"
+  ]
+ },
+ {
+  "name": "Blade!",
+  "attr": "dx",
+  "reference": "PU7:28",
+  "covers": [
+   "Acrobatics",
+   "Armoury",
+   "Axe/Mace",
+   "Broadsword",
+   "Climbing",
+   "Connoisseur",
+   "Current Affairs",
+   "Dropping",
+   "Forced Entry",
+   "Holdout",
+   "Intimidation",
+   "Knife",
+   "Merchant",
+   "Observation",
+   "Polearm",
+   "Rapier",
+   "Saber",
+   "Search",
+   "Shortsword",
+   "Smallsword",
+   "Spear",
+   "Streetwise",
+   "Throwing",
+   "Two-Handed Axe/Mace",
+   "Two-Handed Sword"
+  ]
+ },
+ {
+  "name": "Boat!",
+  "attr": "dx",
+  "reference": "PU7:28",
+  "covers": [
+   "Boating",
+   "Shiphandling",
+   "Submarine"
+  ]
+ },
+ {
+  "name": "Bow!",
+  "attr": "dx",
+  "reference": "PU7:28",
+  "covers": [
+   "Acrobatics",
+   "Armoury",
+   "Blowpipe",
+   "Bow",
+   "Climbing",
+   "Crossbow",
+   "Fast-Draw",
+   "Sling",
+   "Spear Thrower",
+   "Thrown Weapon"
+  ]
+ },
+ {
+  "name": "Businessman!",
+  "attr": "iq",
+  "reference": "PU7:28",
+  "covers": [
+   "Accounting",
+   "Administration",
+   "Current Affairs",
+   "Diplomacy",
+   "Economics",
+   "Finance",
+   "Gambling",
+   "Law",
+   "Market Analysis",
+   "Merchant",
+   "Propaganda"
+  ]
+ },
+ {
+  "name": "Cleaner!",
+  "attr": "iq",
+  "reference": "PU7:28",
+  "covers": [
+   "Animal Handling",
+   "Camouflage",
+   "Chemistry",
+   "Electronics Operation",
+   "Explosives",
+   "Forgery",
+   "Freight Handling",
+   "Hazardous Materials",
+   "Holdout",
+   "Housekeeping",
+   "Search",
+   "Smuggling",
+   "Stealth",
+   "Tracking"
+  ]
+ },
+ {
+  "name": "Cleric!",
+  "attr": "iq",
+  "reference": "PU7:28",
+  "covers": [
+   "Diagnosis",
+   "Esoteric Medicine",
+   "Exorcism",
+   "First Aid",
+   "Hidden Lore",
+   "Meditation",
+   "Occultism",
+   "Philosophy",
+   "Public Speaking",
+   "Religious Ritual",
+   "Surgery",
+   "Teaching",
+   "Theology"
+  ]
+ },
+ {
+  "name": "Computers!",
+  "attr": "iq",
+  "reference": "PU7:29",
+  "covers": [
+   "Computer Hacking",
+   "Computer Operation",
+   "Computer Programming",
+   "Cryptography",
+   "Electronics Repair",
+   "Expert Skill",
+   "Mathematics"
+  ]
+ },
+ {
+  "name": "Courtier!",
+  "attr": "iq",
+  "reference": "PU7:29",
+  "covers": [
+   "Area Knowledge",
+   "Carousing",
+   "Current Affairs",
+   "Dancing",
+   "Games",
+   "Heraldry",
+   "Observation",
+   "Poetry",
+   "Politics",
+   "Public Speaking",
+   "Savoir-Faire",
+   "Singing",
+   "Sports"
+  ]
+ },
+ {
+  "name": "Detective!",
+  "attr": "iq",
+  "reference": "PU7:29",
+  "covers": [
+   "Criminology",
+   "Detect Lies",
+   "Electronics Operation",
+   "Forensics",
+   "Interrogation",
+   "Law",
+   "Observation",
+   "Research",
+   "Savoir-Faire",
+   "Search",
+   "Shadowing",
+   "Streetwise"
+  ]
+ },
+ {
+  "name": "Drive!",
+  "attr": "dx",
+  "reference": "PU7:29",
+  "covers": [
+   "Bicycling",
+   "Driving",
+   "Teamster"
+  ]
+ },
+ {
+  "name": "Druid!",
+  "attr": "iq",
+  "reference": "PU7:29",
+  "covers": [
+   "Animal Handling",
+   "Disguise",
+   "Esoteric Medicine",
+   "Herb Lore",
+   "Hidden Lore",
+   "Naturalist",
+   "Pharmacy",
+   "Religious Ritual",
+   "Survival",
+   "Theology",
+   "Veterinary",
+   "Weather Sense"
+  ]
+ },
+ {
+  "name": "Encyclopedist!",
+  "attr": "iq",
+  "reference": "PU7:30",
+  "covers": [
+   "Area Knowledge",
+   "Current Affairs",
+   "Games",
+   "Hidden Lore",
+   "Research"
+  ]
+ },
+ {
+  "name": "Explorer!",
+  "attr": "per",
+  "reference": "PU7:30",
+  "covers": [
+   "Anthropology",
+   "Camouflage",
+   "Cartography",
+   "Fishing",
+   "Geography",
+   "Gesture",
+   "Meteorology",
+   "Naturalist",
+   "Navigation",
+   "Observation",
+   "Survival",
+   "Tracking",
+   "Traps"
+  ]
+ },
+ {
+  "name": "Face Man!",
+  "attr": "iq",
+  "reference": "PU7:30",
+  "covers": [
+   "Acting",
+   "Administration",
+   "Body Language",
+   "Carousing",
+   "Dancing",
+   "Detect Lies",
+   "Diplomacy",
+   "Fast-Talk",
+   "Gambling",
+   "Intimidation",
+   "Leadership",
+   "Merchant",
+   "Propaganda",
+   "Psychology",
+   "Public Speaking",
+   "Savoir-Faire",
+   "Sex Appeal"
+  ]
+ },
+ {
+  "name": "Fake!",
+  "attr": "iq",
+  "reference": "PU7:30",
+  "covers": [
+   "Acting",
+   "Disguise",
+   "Fast-Talk",
+   "Forgery",
+   "Fortune-Telling",
+   "Leadership",
+   "Mimicry",
+   "Savoir-Faire",
+   "Streetwise"
+  ]
+ },
+ {
+  "name": "Fist!",
+  "attr": "dx",
+  "reference": "PU7:30",
+  "covers": [
+   "Acrobatics",
+   "Boxing",
+   "Brawling",
+   "Judo",
+   "Jumping",
+   "Karate",
+   "Savoir-Faire",
+   "Staff",
+   "Sumo Wrestling",
+   "Tonfa",
+   "Wrestling"
+  ]
+ },
+ {
+  "name": "Gun!",
+  "attr": "dx",
+  "reference": "PU7:30",
+  "covers": [
+   "Armoury",
+   "Beam Weapons",
+   "Fast-Draw",
+   "Gunner",
+   "Guns",
+   "Liquid Projector"
+  ]
+ },
+ {
+  "name": "Hacker!",
+  "attr": "iq",
+  "reference": "PU7:31",
+  "covers": [
+   "Computer Hacking",
+   "Computer Operation",
+   "Computer Programming",
+   "Cryptography",
+   "Electronics Repair",
+   "Expert Skill"
+  ]
+ },
+ {
+  "name": "History!",
+  "attr": "iq",
+  "reference": "PU7:31",
+  "covers": [
+   "Anthropology",
+   "Archaeology",
+   "Area Knowledge",
+   "Current Affairs",
+   "Geography",
+   "Heraldry",
+   "History",
+   "Paleontology",
+   "Sociology"
+  ]
+ },
+ {
+  "name": "Holy Warrior!",
+  "attr": "iq",
+  "reference": "PU7:31",
+  "covers": [
+   "Exorcism",
+   "Hidden Lore",
+   "Intimidation",
+   "Leadership",
+   "Meditation",
+   "Physiology",
+   "Psychology",
+   "Religious Ritual",
+   "Strategy",
+   "Tactics",
+   "Theology"
+  ]
+ },
+ {
+  "name": "Horseman!",
+  "attr": "dx",
+  "reference": "PU7:31",
+  "covers": [
+   "Acrobatics",
+   "Animal Handling",
+   "Diplomacy",
+   "Intimidation",
+   "Lance",
+   "Packing",
+   "Riding",
+   "Teamster",
+   "Veterinary"
+  ]
+ },
+ {
+  "name": "Hunter!",
+  "attr": "iq",
+  "reference": "PU7:31",
+  "covers": [
+   "Animal Handling",
+   "Camouflage",
+   "Falconry",
+   "Fishing",
+   "Hiking",
+   "Mimicry",
+   "Naturalist",
+   "Navigation",
+   "Observation",
+   "Riding",
+   "Stealth",
+   "Survival",
+   "Tracking",
+   "Traps"
+  ]
+ },
+ {
+  "name": "Infiltrator!",
+  "attr": "dx",
+  "reference": "PU7:31",
+  "covers": [
+   "Acrobatics",
+   "Architecture",
+   "Camouflage",
+   "Cartography",
+   "Climbing",
+   "Electronics Operation",
+   "Escape",
+   "Filch",
+   "Forced Entry",
+   "Jumping",
+   "Knot-Tying",
+   "Lockpicking",
+   "Stealth",
+   "Throwing"
+  ]
+ },
+ {
+  "name": "Inventor!",
+  "attr": "iq",
+  "reference": "PU7:32",
+  "covers": [
+   "Bioengineering",
+   "Engineer",
+   "Mathematics"
+  ]
+ },
+ {
+  "name": "Investigator!",
+  "attr": "iq",
+  "reference": "PU7:32",
+  "covers": [
+   "Accounting",
+   "Body Language",
+   "Computer Operation",
+   "Criminology",
+   "Detect Lies",
+   "Electronics Operation",
+   "Forensics",
+   "Intelligence Analysis",
+   "Interrogation",
+   "Lip Reading",
+   "Observation",
+   "Photography",
+   "Research",
+   "Search",
+   "Shadowing",
+   "Speed-Reading",
+   "Tracking"
+  ]
+ },
+ {
+  "name": "Katana!",
+  "attr": "dx",
+  "reference": "PU7:32",
+  "covers": [
+   "Breaking Blow",
+   "Broadsword",
+   "Fast-Draw",
+   "Intimidation",
+   "Power Blow",
+   "Throwing",
+   "Two-Handed Sword"
+  ]
+ },
+ {
+  "name": "Knight!",
+  "attr": "dx",
+  "reference": "PU7:32",
+  "covers": [
+   "Armoury",
+   "Axe/Mace",
+   "Broadsword",
+   "Connoisseur",
+   "Flail",
+   "Lance",
+   "Leadership",
+   "Polearm",
+   "Riding",
+   "Shield",
+   "Spear",
+   "Strategy",
+   "Tactics",
+   "Two-Handed Sword"
+  ]
+ },
+ {
+  "name": "Lore!",
+  "attr": "iq",
+  "reference": "PU7:32",
+  "covers": [
+   "Area Knowledge",
+   "Biology",
+   "Criminology",
+   "Current Affairs",
+   "Diagnosis",
+   "Exorcism",
+   "Expert Skill",
+   "Forensics",
+   "Hidden Lore",
+   "History",
+   "Intelligence Analysis",
+   "Observation",
+   "Occultism",
+   "Physics",
+   "Psychology",
+   "Research",
+   "Search",
+   "Tactics",
+   "Thaumatology",
+   "Theology",
+   "Veterinary"
+  ]
+ },
+ {
+  "name": "Magic!",
+  "attr": "iq",
+  "reference": "PU7:32",
+  "covers": [],
+  "spells": true
+ },
+ {
+  "name": "Map!",
+  "attr": "iq",
+  "reference": "PU7:33",
+  "covers": []
+ },
+ {
+  "name": "Martial Artist!",
+  "attr": "dx",
+  "reference": "PU7:33",
+  "covers": [
+   "Acrobatics",
+   "Axe/Mace",
+   "Climbing",
+   "Fast-Draw",
+   "Flail",
+   "Jitte/Sai",
+   "Judo",
+   "Jumping",
+   "Karate",
+   "Kusari",
+   "Meditation",
+   "Smallsword",
+   "Staff",
+   "Stealth",
+   "Thrown Weapon",
+   "Tonfa"
+  ]
+ },
+ {
+  "name": "Mechanism!",
+  "attr": "iq",
+  "reference": "PU7:33",
+  "covers": [
+   "Armoury",
+   "Artillery",
+   "Carpentry",
+   "Current Affairs",
+   "Engineer",
+   "Explosives",
+   "Liquid Projector",
+   "Lockpicking",
+   "Machinist",
+   "Mathematics",
+   "Mechanic",
+   "Metallurgy",
+   "Smith",
+   "Traps",
+   "Weird Science"
+  ]
+ },
+ {
+  "name": "Medic!",
+  "attr": "iq",
+  "reference": "PU7:33",
+  "covers": [
+   "Chemistry",
+   "Diagnosis",
+   "Expert Skill",
+   "Forensics",
+   "Hazardous Materials",
+   "Naturalist",
+   "Pharmacy",
+   "Physician",
+   "Poisons",
+   "Psychology",
+   "Surgery"
+  ]
+ },
+ {
+  "name": "Medicine!",
+  "attr": "iq",
+  "reference": "PU7:33",
+  "covers": [
+   "Bioengineering",
+   "Biology",
+   "Diagnosis",
+   "Electronics Operation",
+   "Esoteric Medicine",
+   "Expert Skill",
+   "First Aid",
+   "Hypnotism",
+   "Pharmacy",
+   "Physician",
+   "Physiology",
+   "Poisons",
+   "Psychology",
+   "Surgery",
+   "Veterinary"
+  ]
+ },
+ {
+  "name": "Memetics!",
+  "attr": "iq",
+  "reference": "PU7:33",
+  "covers": [
+   "Brainwashing",
+   "Diplomacy",
+   "Expert Skill",
+   "Fast-Talk",
+   "Interrogation",
+   "Leadership",
+   "Merchant",
+   "Politics",
+   "Propaganda",
+   "Psychology",
+   "Sociology",
+   "Teaching"
+  ]
+ },
+ {
+  "name": "Money!",
+  "attr": "iq",
+  "reference": "PU7:34",
+  "covers": [
+   "Administration",
+   "Fast-Talk",
+   "Finance",
+   "Merchant"
+  ]
+ },
+ {
+  "name": "Move!",
+  "attr": "dx",
+  "reference": "PU7:34",
+  "covers": [
+   "Acrobatics",
+   "Aerobatics",
+   "Aquabatics",
+   "Body Sense",
+   "Climbing",
+   "Dancing",
+   "Erotic Art",
+   "Escape",
+   "Flight",
+   "Free Fall",
+   "Hiking",
+   "Jumping",
+   "Running",
+   "Skating",
+   "Skiing",
+   "Stealth",
+   "Swimming"
+  ]
+ },
+ {
+  "name": "Negotiator!",
+  "attr": "iq",
+  "reference": "PU7:34",
+  "covers": [
+   "Carousing",
+   "Detect Lies",
+   "Diplomacy",
+   "Fast-Talk",
+   "Interrogation",
+   "Merchant",
+   "Politics",
+   "Public Speaking",
+   "Savoir-Faire",
+   "Sex Appeal",
+   "Streetwise"
+  ]
+ },
+ {
+  "name": "Occult!",
+  "attr": "iq",
+  "reference": "PU7:34",
+  "covers": [
+   "Alchemy",
+   "Anthropology",
+   "Archaeology",
+   "Area Knowledge",
+   "Criminology",
+   "Current Affairs",
+   "Dreaming",
+   "Exorcism",
+   "Fortune-Telling",
+   "Herb Lore",
+   "Hidden Lore",
+   "History",
+   "Literature",
+   "Occultism",
+   "Psychology",
+   "Religious Ritual",
+   "Research",
+   "Ritual Magic",
+   "Symbol Drawing",
+   "Thaumatology",
+   "Weird Science"
+  ]
+ },
+ {
+  "name": "Perform!",
+  "attr": "iq",
+  "reference": "PU7:34",
+  "covers": [
+   "Current Affairs",
+   "Dancing",
+   "Electronics Operation",
+   "Fire Eating",
+   "Fortune-Telling",
+   "Group Performance",
+   "Makeup",
+   "Mimicry",
+   "Musical Instrument",
+   "Performance",
+   "Public Speaking",
+   "Singing",
+   "Sleight of Hand",
+   "Stage Combat",
+   "Ventriloquism"
+  ]
+ },
+ {
+  "name": "Pilot!",
+  "attr": "dx",
+  "reference": "PU7:34",
+  "covers": [
+   "Piloting",
+   "Shiphandling"
+  ]
+ },
+ {
+  "name": "Pirate!",
+  "attr": "dx",
+  "reference": "PU7:34",
+  "covers": [
+   "Acrobatics",
+   "Boating",
+   "Brawling",
+   "Climbing",
+   "Gunner",
+   "Guns",
+   "Intimidation",
+   "Jumping",
+   "Knife",
+   "Seamanship",
+   "Shiphandling",
+   "Shortsword"
+  ]
+ },
+ {
+  "name": "Psychologist!",
+  "attr": "iq",
+  "reference": "PU7:34",
+  "covers": [
+   "Body Language",
+   "Brainwashing",
+   "Criminology",
+   "Detect Lies",
+   "Hypnotism",
+   "Interrogation",
+   "Mind Block",
+   "Propaganda",
+   "Psychology"
+  ]
+ },
+ {
+  "name": "Scholar!",
+  "attr": "iq",
+  "reference": "PU7:35",
+  "covers": [
+   "Anthropology",
+   "Archaeology",
+   "Cartography",
+   "Economics",
+   "Geography",
+   "Heraldry",
+   "History",
+   "Literature",
+   "Occultism",
+   "Philosophy",
+   "Public Speaking",
+   "Sociology",
+   "Teaching",
+   "Theology"
+  ]
+ },
+ {
+  "name": "Science!",
+  "attr": "iq",
+  "reference": "PU7:35",
+  "covers": [
+   "Astronomy",
+   "Bioengineering",
+   "Biology",
+   "Chemistry",
+   "Engineer",
+   "Geology",
+   "Mathematics",
+   "Metallurgy",
+   "Meteorology",
+   "Naturalist",
+   "Paleontology",
+   "Physics",
+   "Psychology"
+  ]
+ },
+ {
+  "name": "Scout!",
+  "attr": "iq",
+  "reference": "PU7:35",
+  "covers": [
+   "Camouflage",
+   "Cartography",
+   "Gesture",
+   "Hiking",
+   "Mimicry",
+   "Navigation",
+   "Observation",
+   "Shadowing",
+   "Stealth",
+   "Survival",
+   "Tracking",
+   "Traps"
+  ]
+ },
+ {
+  "name": "Security!",
+  "attr": "per",
+  "reference": "PU7:35",
+  "covers": [
+   "Architecture",
+   "Body Language",
+   "Detect Lies",
+   "Electronics Operation",
+   "Expert Skill",
+   "Intimidation",
+   "Law",
+   "Observation",
+   "Search",
+   "Shadowing",
+   "Stealth",
+   "Tactics"
+  ]
+ },
+ {
+  "name": "Servant!",
+  "attr": "iq",
+  "reference": "PU7:35",
+  "covers": [
+   "Accounting",
+   "Administration",
+   "Computer Operation",
+   "Connoisseur",
+   "Cooking",
+   "Current Affairs",
+   "Diplomacy",
+   "Disguise",
+   "Driving",
+   "Fast-Talk",
+   "First Aid",
+   "Freight Handling",
+   "Gardening",
+   "Heraldry",
+   "Housekeeping",
+   "Intimidation",
+   "Makeup",
+   "Professional Skill",
+   "Savoir-Faire",
+   "Sewing",
+   "Sex Appeal",
+   "Teaching",
+   "Teamster"
+  ]
+ },
+ {
+  "name": "Shooter!",
+  "attr": "dx",
+  "reference": "PU7:35",
+  "covers": [
+   "Acrobatics",
+   "Armoury",
+   "Brawling",
+   "Crossbow",
+   "Fast-Draw",
+   "Forced Entry",
+   "Gunner",
+   "Guns",
+   "Jumping",
+   "Liquid Projector",
+   "Stealth",
+   "Throwing"
+  ]
+ },
+ {
+  "name": "Spy!",
+  "attr": "iq",
+  "reference": "PU7:36",
+  "covers": [
+   "Acting",
+   "Current Affairs",
+   "Detect Lies",
+   "Disguise",
+   "Escape",
+   "Fast-Talk",
+   "Holdout",
+   "Interrogation",
+   "Observation",
+   "Pickpocket",
+   "Search",
+   "Shadowing",
+   "Sleight of Hand",
+   "Stealth",
+   "Tracking"
+  ]
+ },
+ {
+  "name": "Stick!",
+  "attr": "dx",
+  "reference": "PU7:36",
+  "covers": [
+   "Acrobatics",
+   "Armoury",
+   "Axe/Mace",
+   "Broadsword",
+   "Flail",
+   "Jumping",
+   "Shortsword",
+   "Smallsword",
+   "Staff",
+   "Thrown Weapon",
+   "Two-Handed Axe/Mace",
+   "Two-Handed Flail",
+   "Two-Handed Sword"
+  ]
+ },
+ {
+  "name": "Swashbuckler!",
+  "attr": "dx",
+  "reference": "PU7:36",
+  "covers": [
+   "Acrobatics",
+   "Boxing",
+   "Brawling",
+   "Broadsword",
+   "Climbing",
+   "Cloak",
+   "Fast-Draw",
+   "Jumping",
+   "Knife",
+   "Main-Gauche",
+   "Rapier",
+   "Saber",
+   "Shield",
+   "Shortsword",
+   "Smallsword",
+   "Stealth",
+   "Thrown Weapon",
+   "Wrestling"
+  ]
+ },
+ {
+  "name": "Sword!",
+  "attr": "dx",
+  "reference": "PU7:36",
+  "covers": [
+   "Acrobatics",
+   "Broadsword",
+   "Fast-Draw",
+   "Force Sword",
+   "Jitte/Sai",
+   "Jumping",
+   "Knife",
+   "Rapier",
+   "Saber",
+   "Shortsword",
+   "Smallsword"
+  ]
+ },
+ {
+  "name": "Talker!",
+  "attr": "iq",
+  "reference": "PU7:36",
+  "covers": [
+   "Acting",
+   "Administration",
+   "Carousing",
+   "Diplomacy",
+   "Fortune-Telling",
+   "Intimidation",
+   "Leadership",
+   "Politics",
+   "Propaganda",
+   "Public Speaking",
+   "Savoir-Faire",
+   "Sex Appeal",
+   "Streetwise",
+   "Teaching"
+  ]
+ },
+ {
+  "name": "Ten-Hut!",
+  "attr": "iq",
+  "reference": "PU7:36",
+  "covers": [
+   "Acting",
+   "Architecture",
+   "Area Knowledge",
+   "Armoury",
+   "Camouflage",
+   "Electronics Operation",
+   "Electronics Repair",
+   "Engineer",
+   "Explosives",
+   "First Aid",
+   "Forward Observer",
+   "Gesture",
+   "Hiking",
+   "Intelligence Analysis",
+   "Interrogation",
+   "Leadership",
+   "Mechanic",
+   "Parachuting",
+   "Propaganda",
+   "Running",
+   "Savoir-Faire",
+   "Scuba",
+   "Stealth",
+   "Strategy",
+   "Tactics"
+  ]
+ },
+ {
+  "name": "Thief!",
+  "attr": "dx",
+  "reference": "PU7:37",
+  "covers": [
+   "Climbing",
+   "Escape",
+   "Filch",
+   "Forced Entry",
+   "Gesture",
+   "Holdout",
+   "Lockpicking",
+   "Pickpocket",
+   "Search",
+   "Shadowing",
+   "Sleight of Hand",
+   "Smuggling",
+   "Stealth",
+   "Streetwise",
+   "Traps",
+   "Urban Survival"
+  ]
+ },
+ {
+  "name": "Throw!",
+  "attr": "dx",
+  "reference": "PU7:37",
+  "covers": [
+   "Acrobatics",
+   "Armoury",
+   "Bolas",
+   "Climbing",
+   "Cloak",
+   "Fast-Draw",
+   "Games",
+   "Lasso",
+   "Net",
+   "Spear Thrower",
+   "Throwing",
+   "Throwing Art",
+   "Thrown Weapon"
+  ]
+ },
+ {
+  "name": "Wheel Man!",
+  "attr": "dx",
+  "reference": "PU7:37",
+  "covers": [
+   "Artillery",
+   "Boating",
+   "Driving",
+   "Electronics Operation",
+   "Freight Handling",
+   "Gunner",
+   "Mechanic",
+   "Navigation",
+   "Parachuting",
+   "Piloting",
+   "Shadowing",
+   "Submarine"
+  ]
+ },
+ {
+  "name": "Whip!",
+  "attr": "dx",
+  "reference": "PU7:37",
+  "covers": [
+   "Acrobatics",
+   "Armoury",
+   "Climbing",
+   "Cloak",
+   "Erotic Art",
+   "Flail",
+   "Force Whip",
+   "Garrote",
+   "Knot-Tying",
+   "Kusari",
+   "Lasso",
+   "Monowire Whip",
+   "Net",
+   "Two-Handed Flail",
+   "Whip"
+  ]
+ },
+ {
+  "name": "Wire Rat!",
+  "attr": "iq",
+  "reference": "PU7:37",
+  "covers": [
+   "Camouflage",
+   "Electrician",
+   "Electronics Operation",
+   "Electronics Repair",
+   "Holdout",
+   "Scrounging",
+   "Search",
+   "Smuggling",
+   "Traps"
+  ]
+ },
+ {
+  "name": "Wizard!",
+  "attr": "iq",
+  "reference": "PU7:37",
+  "covers": [
+   "Alchemy",
+   "Body Sense",
+   "Hazardous Materials",
+   "Hidden Lore",
+   "Innate Attack",
+   "Meditation",
+   "Occultism",
+   "Research",
+   "Teaching",
+   "Thaumatology",
+   "Writing"
+  ]
+ }
+]

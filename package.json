@@ -1,0 +1,10 @@
+{
+  "name": "gurps-sheets",
+  "private": true,
+  "type": "module",
+  "description": "Static GURPS 4e character sheet builder (no build step; this file only exists so Node runs the tests as ES modules).",
+  "scripts": {
+    "test": "node --test tests/",
+    "serve": "python3 -m http.server 8000"
+  }
+}
